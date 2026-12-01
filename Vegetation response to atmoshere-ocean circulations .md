@@ -7,15 +7,15 @@ official: false
 
 ---
 
-# Vegetation response to atmosphere-ocean circulations <!--{ as="img" mode="hero" src="https://raw.githubusercontent.com/ESA-eodashboards/eodashboard-narratives/89c699125d9c76a3a02b0a52d76c74bde174dc36/assets/thmimif/titleimage-1795163269394.jpg") }--> 
-## Authors: Theresa Mimi Freiß¹, Thomas Himmer¹ and Fabian Unterasinger¹ <!--{ style="font-size:1.5rem;opacity:0.7;margin-top:1rem;" }-->
-> ¹ Vienna University of Technology
+# Vegetation response to atmosphere-ocean circulations <!--{ as="img" mode="hero" src="https://raw.githubusercontent.com/ESA-eodashboards/eodashboard-narratives/89c699125d9c76a3a02b0a52d76c74bde174dc36/assets/thmimif/titleimage-1795163269394.jpg" }-->
+#### <span style="color: orange; font-size: 0.9em;">Authors: Theresa Mimi Freiß¹, Thomas Himmer¹ and Fabian Unterasinger¹</span><br><span style="color: white; font-size: 0.8em; font-weight: normal;">¹Vienna University of Technology</span>
 
+## 
 *This story is based on results from the Science Hub Challenges organised and hosted by ESA's ESRIN Science Hub in **November 2026**. It was developed by a team from the **Vienna University of Technology**.*
 
 ## 
-<p align="center">
-  <img src="https://upload.wikimedia.org/wikipedia/commons/a/a1/TU_Wien-Logo.svg?utm_source=de.wikipedia.org&utm_campaign=index&utm_content=original" alt="TU Wien" height="80" style="margin: 0 15px;"/>
+<p align="center" style="margin: 40px 0;">
+  <img src="https://upload.wikimedia.org/wikipedia/commons/a/a1/TU_Wien-Logo.svg" alt="TU Wien" height="80" style="margin: 0 60px;"/>
 </p>
 
 ## Challenge
