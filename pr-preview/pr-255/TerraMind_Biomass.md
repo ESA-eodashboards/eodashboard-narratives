@@ -213,5 +213,5 @@ Hover over a metric name in the table for a short explanation. Negative R² valu
 - **TerraTorch Framework**: Gomes, C., et al. (2025). TerraTorch: The Geospatial Foundation Models Toolkit for PyTorch. https://github.com/IBM/terratorch
 
 
-## Contributors
+### Contributors
 - **Torben Dedring** (Ruhr-Universität Bochum) — Methodology, model architecture, data pipeline, validation and StoryMap curation.
