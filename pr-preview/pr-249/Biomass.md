@@ -278,6 +278,25 @@ Based on this relationship, we explore the development of an empirical **wetness
   Overall, the results highlight the potential of Biomass P-band SAR for observing temporal changes in complex mangrove environments. However, longer time series, more precise sea-level data, and in-situ measurements will be necessary to better understand the relationship between radar scattering and water dynamics and to establish a reliable wetness indicator in the future.
 </p>
 
+## Open Science
+
+| **Name** | **Type** | **Agency / Provider** | **Description / Usage** |
+| --- | --- | --- | --- |
+| **[BIOMASS L1C](https://earth.esa.int/eogateway/missions/biomass/biomass-data)** | Dataset | ESA | P-band fully polarimetric SAR (HH, HV, VH, VV) over the Sundarbans near Harinagar, Bangladesh: seven acquisitions every 3 days from 25 July to 12 August 2026. Used to reconstruct the scattering matrix and for the Pauli RGB, the Freeman-Durden and Yamaguchi decompositions and the temporal coherence analysis. |
+| **[BIOMASS L2A forest / non-forest mask](https://earth.esa.int/eogateway/missions/biomass/biomass-data)** | Dataset | ESA | Forest mask from the L2A annotation folder, regridded to ~50 m (0.0005°). Used to keep forest pixels only when selecting the areas of interest. |
+| **[Sentinel-1 SLC](https://dataspace.copernicus.eu/data-collections/copernicus-sentinel-missions/sentinel-1)** | Dataset | ESA / Copernicus | C-band VV interferometric coherence from 6- or 12-day pairs within ±12 days of the BIOMASS window. Used for comparison with BIOMASS P-band coherence over the same forest. |
+| **[openEO on the Copernicus Data Space Ecosystem](https://dataspace.copernicus.eu/analyse/openeo)** | Data Access / Processing Platform | ESA / Copernicus | Used to access and process the Sentinel-1 SLC bursts. |
+| **[Copernicus Marine global ocean analysis & forecast](https://data.marine.copernicus.eu/products)** | Dataset | Copernicus Marine Service | Hourly total sea level at the nearest valid cell to 21.6456° N, 89.5396° E, 25 July – 12 August 2026. Compared with the BIOMASS scattering components to test for a tidal signal. |
+| **[Freeman-Durden decomposition](https://doi.org/10.1109/36.673687)** | Method | Freeman & Durden (1998) | Three-component decomposition separating the radar return into surface, double-bounce and volume scattering. |
+| **[Yamaguchi decomposition](https://doi.org/10.1109/TGRS.2005.852084)** | Method | Yamaguchi et al. (2005) | Four-component decomposition adding helix scattering. Used to track scattering fractions and powers in each area of interest over time. |
+| **[EOX Maps WMTS (s2cloudless 2025)](https://tiles.maps.eox.at/wmts/1.0.0/WMTSCapabilities.xml)** | Basemap / Mapping Service | EOX | Background layer for the interactive map tour of Harinagar, Bangladesh. |
+| **[EO Dashboard](https://eodashboard.org)** | Platform / Web Tool | ESA, NASA, JAXA | Hosts the interactive map tour of the study area. |
+
+### <!--{ nav="false"}--> References
+
+1. Freeman, A., & Durden, S. L. (1998). A three-component scattering model for polarimetric SAR data. *IEEE Transactions on Geoscience and Remote Sensing*, 36(3), 963–973. https://doi.org/10.1109/36.673687
+2. Yamaguchi, Y., Moriyama, T., Ishido, M., & Yamada, H. (2005). Four-component scattering model for polarimetric SAR image decomposition. *IEEE Transactions on Geoscience and Remote Sensing*, 43(8), 1699–1706. https://doi.org/10.1109/TGRS.2005.852084
+
 
 ## Contributors
 Authors, contributors, and reviewers from [Ruhr University Bochum](https://services.ruhr-uni-bochum.de/en/rub-logo) and [TU Wien](https://fam.tuwien.ac.at/lehre/arbeiten/logos/Logos_TU/TU-Signet.jpg). (https://www.esa.int)
