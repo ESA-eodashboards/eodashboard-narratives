@@ -1,3 +1,12 @@
+---
+cover-image: https://images.unsplash.com/photo-1773160063998-d4f9560ae5ad?q=80&w=1632&auto=format&fit=crop&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D](https://media.istockphoto.com/id/636399938/it/foto/paesaggio-urbano-di-torino-allalba.jpg?s=612x612&w=0&k=20&c=yemCm6bo7EFGa_CcPZfKIZ5lNfNY7e3tjfi-xITU0hU=
+date: 2026-08-01
+theme: Atmopshere
+tags: Urban, Heat
+official: false
+collections: collectionIdentifier1, collectionIdentifier2
+---
+
 # Mapping urban heat exposure and vulnerability using EO data <!--{ as="img" mode="hero" src="https://media.istockphoto.com/id/636399938/it/foto/paesaggio-urbano-di-torino-allalba.jpg?s=612x612&w=0&k=20&c=yemCm6bo7EFGa_CcPZfKIZ5lNfNY7e3tjfi-xITU0hU=" }-->
 #### 
 
