@@ -1,3 +1,12 @@
+---
+cover-image: https://www.esa.int/var/esa/storage/images/esa_multimedia/images/2021/08/monitoring_air_quality/23426746-1-eng-GB/Monitoring_air_quality_pillars.jpg
+date: 2026-08-01
+theme: Atmopshere
+tags: Urban, Heat
+official: false
+collections: collectionIdentifier1, collectionIdentifier2
+---
+
 # Air pollution risk mapping with Sentinel-5P and socio-environmental indicators <!--{ as="img" mode="hero" src="https://www.esa.int/var/esa/storage/images/esa_multimedia/images/2021/08/monitoring_air_quality/23426746-1-eng-GB/Monitoring_air_quality_pillars.jpg" }-->
 #### 
 
