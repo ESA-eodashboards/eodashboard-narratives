@@ -8,14 +8,12 @@ collections: collectionIdentifier1, collectionIdentifier2
 ---
 
 # Air pollution risk mapping with Sentinel-5P and socio-environmental indicators <!--{ as="img" mode="hero" src="https://www.esa.int/var/esa/storage/images/esa_multimedia/images/2021/08/monitoring_air_quality/23426746-1-eng-GB/Monitoring_air_quality_pillars.jpg" }-->
-#### 
+#### <small>Authors: Afshin Moazzam¹, Haipeng Zhu¹, Sveva Zanetti¹, Zacharias Lagouros² and Zoi Giakati²  <br><sub style='font-size:0.7em'>¹ Politecnico di Milano ² University of Thessaloniki</sub></small>
 
-## Authors: Afshin Moazzam¹, Haipeng Zhu¹, Sveva Zanetti¹, Zacharias Lagouros² and Zoi Giakati²
-> ¹ Politecnico di Milano ² University of Thessaloniki
-
-## <!--{ nav="false" }-->
+## 
 
 *This story is based on results from the Science Hub Challenges organised and hosted by ESA's ESRIN Science Hub from 14/09/2026 to 18/09/2026. It was developed by a team from the Politecnico di Milano and University of Thessaloniki.*
+
 
 ## 
 <p align="center">
