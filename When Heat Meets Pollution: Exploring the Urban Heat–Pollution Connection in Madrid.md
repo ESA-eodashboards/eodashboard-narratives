@@ -8,11 +8,9 @@ collections: collectionIdentifier1, collectionIdentifier2
 ---
 
 # When Heat Meets Pollution: Mapping Madrid’s Urban Heat–Air Quality Connection from Space <!--{ as="img" mode="hero" src="https://raw.githubusercontent.com/ESA-eodashboards/eodashboard-narratives/7a9015e727bdd1b39edfc85fc116f6b7f4a9c91d/assets/vittorez/WhatsApp-Image-2026-09-18-at-00.09.00-1789683136373.jpeg" }--> 
+#### <small>Authors: Gianluca Flaminio¹, Nikolina Zallemi¹, Vittoria Rezzuto¹, and Thomas Xolias² <br><sub style='font-size:0.7em'>¹Politecnico di Milano  ² Aristotle University of Thessaloniki</sub></small>
 
-
-
-## <!--{ nav="false"}--> Authors: Gianluca Flaminio¹, Nikolina Zallemi¹, Vittoria Rezzuto¹, and Thomas Xolias²
-> ¹ Politecnico di Milano  ² Aristotle University of Thessaloniki
+## 
 
 *This story is based on results from the Science Hub Challenges organised and hosted by ESA's ESRIN Science Hub on 14-18 September 2026. It was developed by a team from Politecnico di Milano and Aristotle University of Thessaloniki.*
 
