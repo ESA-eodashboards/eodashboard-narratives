@@ -13,6 +13,8 @@ collections: collectionIdentifier1, collectionIdentifier2
 ## Authors: Afshin Moazzam¹, Haipeng Zhu¹, Sveva Zanetti¹, Zacharias Lagouros² and Zoi Giakati²
 > ¹ Politecnico di Milano ² University of Thessaloniki
 
+## <!--{ nav="false" }-->
+
 *This story is based on results from the Science Hub Challenges organised and hosted by ESA's ESRIN Science Hub from 14/09/2026 to 18/09/2026. It was developed by a team from the Politecnico di Milano and University of Thessaloniki.*
 
 ## 
