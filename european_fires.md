@@ -80,7 +80,7 @@ CO observations over the Gironde region on the day the fire started. The elevate
 The analysis focuses on the urban areas to the west of the fire origin, where the smoke plume was observed extending from the Gironde forest. By combining the GHS built-up surface mask with the TROPOMI CO time series, it is possible to quantify not just the atmospheric emissions but specifically **the exposure of populated areas to those emissions**, a critical distinction for understanding the **human health impacts of wildfire events**.
 
 <center>
-<img src="https://esa-eodashboards.github.io/eodashboard-notebooks/build/1f60d282fc802a294fa01f3bff68deff.png" width="400">
+<img src="https://raw.githubusercontent.com/eurodatacube/eodash-assets/main/stories/european-fires/fire_impact_figure.png" width="400">
 
 <span style="font-size:15px;">Peak of CO concentrations </span>
 </center>
