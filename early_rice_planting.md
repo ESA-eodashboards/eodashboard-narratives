@@ -1,5 +1,5 @@
 ---
-cover-image: "https://raw.githubusercontent.com/eurodatacube/eodash-assets/main/stories/Earth Observing Dashboard-Agriculture-Rice/hero.jpg"
+cover-image: "https://raw.githubusercontent.com/eurodatacube/eodash-assets/main/stories/Earth%20Observing%20Dashboard-Agriculture-Rice/hero.jpg"
 date: 2025-01-01
 theme: covid-19
 tags: agriculture
@@ -7,7 +7,7 @@ official: true
 collections: E10c_rice_planting, CV_Covid_19_cases
 ---
 
-# Covid-19 Impacts on Rice Planting <!--{ as="img" mode="hero" src="https://raw.githubusercontent.com/eurodatacube/eodash-assets/main/stories/Earth Observing Dashboard-Agriculture-Rice/hero.jpg" }-->
+# Covid-19 Impacts on Rice Planting <!--{ as="img" mode="hero" src="https://raw.githubusercontent.com/eurodatacube/eodash-assets/main/stories/Earth%20Observing%20Dashboard-Agriculture-Rice/hero.jpg" }-->
 ### Early Rice Planting in Sacramento (California) <!--{ style="font-size:1.5rem;opacity:0.7;margin-top:1rem;" }-->
 
 ## <!--{ nav="false" }-->
