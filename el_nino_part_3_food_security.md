@@ -4,7 +4,7 @@ date: 2025-01-01
 theme: agriculture
 tags: food-security
 official: true
-collections: N6_geoglam
+collections: N6
 ---
 
 # El Niño 2023-2024: Impacts on food security<!--{ as="img" mode="hero" src="https://raw.githubusercontent.com/eurodatacube/eodash-assets/refs/heads/main/stories/el_nino_part_3/elNinoPart3StoryHeaderImage.jpg" }-->
