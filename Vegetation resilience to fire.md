@@ -258,7 +258,7 @@ The **timing** of recovery, in contrast, is very similar, with medians of about 
 
 #### Notebook
 Access the notebook to reproduce the study workflow.
-<iframe width="100%" height="600" src="" frameborder="0"></iframe>
+<iframe width="100%" height="600" src="https://esa-eodashboards.github.io/eodashboard-notebooks/notebooks/science-hub-challenge-november-2026/team3-challenge-vegetation-resilience-to-fire-note/" frameborder="0"></iframe>
 
 #### References
 - Forzieri, G., Dakos, V., McDowell, N. G., Ramdane, A., & Cescatti, A. (2022). Emerging signals of declining forest resilience under climate change. *Nature*, 608, 534–539. https://doi.org/10.1038/s41586-022-04959-9
