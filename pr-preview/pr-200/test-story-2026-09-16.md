@@ -11,13 +11,6 @@ collections: collectionIdentifier1, collectionIdentifier2
 
 ### Authors: Jatuporn Nontasiri<sup>1</sup>, Natnaphat Subtaweepollert<sup>1</sup>, Matawee Srisawat<sup>2</sup>, Nathaphat Kingkaew<sup>3</sup>, Suppanut Makrak<sup>3</sup>, Premwadee Traitangwong<sup>4</sup><!--{ style="font-size:2.0rem;opacity:0.7;margin-top:1rem; color:Yellow" }-->
 
-<div style="text-align:left; font-size:1.5rem; opacity:0.85; margin-top:1rem; color:Yellow; line-height:1.3;">
-  <span>¹ Office of Agricultural Economics (OAE), Ministry of Agriculture and Cooperatives, Bangkok, Thailand.</span><br>
-  <span>² Geo-Informatics and Space Technology Development Agency (GISTDA), Bangkok, Thailand.</span><br>
-  <span>³ Rice Department, Ministry of Agriculture and Cooperatives, Bangkok, Thailand.</span><br>
-  <span>⁴ Thai Meteorological Department (TMD), Ministry of Digital Economy and Society, Bangkok, Thailand.</span>
-</div>
-
 
 ##  <!--{ nav="false"}-->
 #### Introduction
