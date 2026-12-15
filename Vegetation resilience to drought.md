@@ -238,7 +238,7 @@ The lag-1 autocorrelation (AR1) analysis showed increasing persistence during th
 
 #### Notebook
 Access the notebook to reproduce the study workflow.
-<iframe width="100%" height="600" src="" frameborder="0"></iframe>
+<iframe width="100%" height="600" src="https://esa-eodashboards.github.io/eodashboard-notebooks/notebooks/science-hub-challenge-november-2026/sciencehubchallengenov2026-notebook-team-2-vegetat/" frameborder="0"></iframe>
 
 #### References
 1. World Bank Blogs. *Building drought resilience across Southern Africa: a regional imperative.* https://blogs.worldbank.org/en/africacan/building-drought-resilience-across-southern-africa-a-regional-imperative
