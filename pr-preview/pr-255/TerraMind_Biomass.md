@@ -1,22 +1,22 @@
 ---
-cover-image: https://raw.githubusercontent.com/tdedring/eodashboard-narratives/refs/heads/tdedring/terramindbiomass/assets/tdedring/Title_600x400.png
+cover-image: https://raw.githubusercontent.com/ESA-eodashboards/eodashboard-narratives/e783762834882fe57394e1f773f6f79d4b1a62e3/assets/tdedring/Title_600x400.png
 date: 2026-11-20
-theme: esa-biomass-terramind
+theme: biomass
 tags: biomass, terramind, forest-canopy-height, sar, sentinel-1, sentinel-2, foundation-models
 official: false
 
 ---
 
-# Forest Canopy Height Beyond the BIOMASS Mission: Learning P-band Forest Structure from Sentinel Data with TerraMind <!--{ as="img" mode="hero" src="https://raw.githubusercontent.com/tdedring/eodashboard-narratives/refs/heads/tdedring/terramindbiomass/assets/tdedring/Title_600x400.png" }-->
-## Authors: Torben Dedring¹  <!--{ style="font-size:1.5rem;opacity:0.7;margin-top:1rem;" }-->
-> ¹ Ruhr-Universität Bochum
+# Forest Canopy Height Beyond the BIOMASS Mission: Learning P-band Forest Structure from Sentinel Data with TerraMind <!--{ as="img" mode="hero" src="https://raw.githubusercontent.com/ESA-eodashboards/eodashboard-narratives/e783762834882fe57394e1f773f6f79d4b1a62e3/assets/tdedring/Title_600x400.png" }-->
+#### <span style="color: orange; font-size: 0.9em;">Authors: Torben Dedring¹</span><br><span style="color: white; font-size: 0.8em; font-weight: normal;">¹Ruhr-Universität Bochum</span>
 
-*This story is based on results from the Science Hub Challenges organised and hosted by ESA's ESRIN Science Hub in **11/2026**. It was developed by a team from **Ruhr-Universität Bochum**.*
+## 
+*This story is based on results from the Science Hub Challenges organised and hosted by ESA's ESRIN Science Hub in **November 2026**. It was developed by a team from **Ruhr-Universität Bochum**.*
 
 ##  <!--{ nav="false"}-->
-<p align="center">
-  <img src="https://raw.githubusercontent.com/tdedring/eodashboard-narratives/refs/heads/tdedring/terramindbiomass/assets/tdedring/RUB_Logo.png" alt="Ruhr-Universität Bochum" height="80" style="margin: 0 15px;"/>
-  <img src="https://raw.githubusercontent.com/tdedring/eodashboard-narratives/refs/heads/tdedring/terramindbiomass/assets/tdedring/indygis_Logo.png" alt="indygis" height="80" style="margin: 0 15px;"/>
+<p align="center" style="margin: 40px 0;">
+  <img src="https://raw.githubusercontent.com/ESA-eodashboards/eodashboard-narratives/e783762834882fe57394e1f773f6f79d4b1a62e3/assets/tdedring/RUB_Logo.png" alt="Ruhr-Universität Bochum" height="80" style="margin: 0 60px;"/>
+  <img src="https://raw.githubusercontent.com/ESA-eodashboards/eodashboard-narratives/e783762834882fe57394e1f773f6f79d4b1a62e3/assets/tdedring/indygis_Logo.png" alt="indygis" height="80" style="margin: 0 60px;"/>
 </p>
 
 
@@ -26,9 +26,9 @@ ESA's BIOMASS mission (Earth Explorer 7), launched in April 2025, is the first s
 ## Objective
 The objective of this study is to learn, while BIOMASS is in orbit, how its P-band canopy height relates to freely available Sentinel-2, Sentinel-1 and Copernicus DEM data. To do so, we adapted **TerraMind v1**, a deep-learning foundation model for Earth observation developed by IBM and ESA Φ-lab, and trained it on BIOMASS canopy height across globally distributed forest regions. Once trained, such a model needs only Sentinel and DEM data. It could therefore continue to provide BIOMASS-like canopy height estimates after the BIOMASS mission has ended, and fill gaps between BIOMASS acquisitions.
 
-## Methodology
+## Data and Methods
 
-### Dataset
+#### Dataset
 All inputs are resampled onto the native BIOMASS Level-2A grid (3 arcsec, about 90 × 92 m at the equator) and cut into 41,019 patches of 256 × 256 pixels.
 
 - **Reference labels (ESA BIOMASS Level-2A)**: Forest Canopy Height from P-band PolInSAR (200 m product resolution, delivered on the ~92 m grid). Values above 75 m are treated as PolInSAR outliers and masked. The BIOMASS Ground Notch backscatter (HH, HV, VV) is used only as an auxiliary training signal that helps the model learn ground/canopy structure.
@@ -37,7 +37,7 @@ All inputs are resampled onto the native BIOMASS Level-2A grid (3 arcsec, about 
 - **Terrain inputs**: Copernicus DEM GLO-30 elevation.
 
 <p align="center">
-  <img src="https://raw.githubusercontent.com/tdedring/eodashboard-narratives/refs/heads/tdedring/terramindbiomass/assets/tdedring/Example_Patch.png" alt="Example training patch: Sentinel-2, Sentinel-1 and Copernicus DEM inputs, BIOMASS Ground Notch (auxiliary target) and BIOMASS canopy height (target)" style="width:100%;max-width:1200px;"/>
+  <img src="https://raw.githubusercontent.com/ESA-eodashboards/eodashboard-narratives/e783762834882fe57394e1f773f6f79d4b1a62e3/assets/tdedring/Example_Patch.png" alt="Example training patch: Sentinel-2, Sentinel-1 and Copernicus DEM inputs, BIOMASS Ground Notch (auxiliary target) and BIOMASS canopy height (target)" style="width:100%;max-width:1200px;"/>
 </p>
 
 *Example training patch (256 × 256 pixels): the three inputs, the auxiliary target and the canopy height target.*
@@ -51,7 +51,7 @@ The dataset spans **20 global Regions of Interest** across four regimes:
 - **Fragmented agricultural and urban landscapes**: North China Plain (Shandong), Pearl River Delta (China), Urban Industrial Corridor (Brazil).
 
 
-### Data Sources & Normalization
+#### Data Sources & Normalization
 Sentinel-2 comes from the 2026 quarterly mosaic of the BIOMASS acquisition quarter, or the nearest available quarter. Sentinel-1 comes from the global mosaics over the same area; their acquisition period could not always be matched to the BIOMASS date. All data are streamed as Cloud-Optimized GeoTIFFs and resampled to the BIOMASS grid.
 
 | Modality | Product | Source | Preprocessing | Normalization |
@@ -62,26 +62,26 @@ Sentinel-2 comes from the 2026 quarterly mosaic of the BIOMASS acquisition quart
 | **Radar (S1)** | Sentinel-1 GRD global mosaics (VV, VH) | Copernicus Data Space Ecosystem | Converted to dB; resampled to the BIOMASS grid | TerraMind pretraining statistics for the foundation model; dataset statistics for the refiner |
 | **Terrain (DEM)** | Copernicus DEM GLO-30 | AWS Open Data | Bilinear resampling to the BIOMASS grid; relief and slope derived | TerraMind pretraining statistics for the foundation model; dataset statistics for the refiner |
 
-### Training & Validation Split
+#### Training & Validation Split
 About 15% of each region is held out for validation, chosen so that validation and training pixels overlap as little as possible. Within each region, BIOMASS scenes with overlapping footprints are grouped, and whole groups go to validation, which gives zero pixel overlap. Where all scenes of a region overlap into one group, the region is instead divided into 0.5° grid cells and whole cells are held out. No patch is discarded.
 
 
 ## Earth observations <!--{ as="eox-map" mode="tour" }-->
 
-### <!--{ layers='[{"type":"Group","properties":{"id":"BaseLayersGroup","title":"Base Layers"},"layers":[{"type":"Tile","properties":{"id":"cloudless-2024;:;EPSG:3857","title":"EOxCloudless 2024"},"source":{"type":"XYZ","url":"//s2maps-tiles.eu/wmts/1.0.0/s2cloudless-2024_3857/default/g/{z}/{y}/{x}.jpeg","projection":"EPSG:3857"},"visible":true},{"type":"Tile","properties":{"id":"OSM;:;EPSG:3857","title":"OSM Background"},"source":{"type":"XYZ","url":"//s2maps-tiles.eu/wmts/1.0.0/osm_3857/default/g/{z}/{y}/{x}.jpeg","projection":"EPSG:3857"},"visible":false},{"type":"Tile","properties":{"id":"terrain-light;:;EPSG:3857","title":"Terrain Light"},"source":{"type":"XYZ","url":"//s2maps-tiles.eu/wmts/1.0.0/terrain-light_3857/default/g/{z}/{y}/{x}.jpeg","projection":"EPSG:3857"},"visible":false}]},{"type":"Group","properties":{"id":"AnalysisGroup","title":"Data Layers"},"layers":[{"type":"Vector","properties":{"id":"trainvalfootprints","title":"Training & Validation Footprints (Train vs. Val)"},"source":{"type":"Vector","url":"https://raw.githubusercontent.com/tdedring/eodashboard-narratives/refs/heads/tdedring/terramindbiomass/assets/tdedring/TrainValRegions.geojson","format":"GeoJSON"},"visible":true,"style":{"stroke-color":["match",["get","split"],"train","#0077ff","val","#ff3300","#ff9900"],"stroke-width":2,"fill-color":["match",["get","split"],"train","rgba(0, 119, 255, 0.25)","val","rgba(255, 51, 0, 0.35)","rgba(255, 153, 0, 0.25)"]}}]},{"type":"Group","properties":{"id":"OverlayGroup","title":"Overlay Layers"},"layers":[{"type":"Tile","properties":{"id":"overlay_bright;:;EPSG:3857","title":"Overlay labels"},"source":{"type":"XYZ","url":"//s2maps-tiles.eu/wmts/1.0.0/overlay_base_bright_3857/default/g/{z}/{y}/{x}.png","projection":"EPSG:3857"}}]}]' zoom="2.1" center=[-10.569682342641302,7.8903138332408105] projection="EPSG:3857" animationOptions={duration:500}}-->
+### <!--{ layers='[{"type":"Group","properties":{"id":"BaseLayersGroup","title":"Base Layers"},"layers":[{"type":"Tile","properties":{"id":"cloudless-2024;:;EPSG:3857","title":"EOxCloudless 2024"},"source":{"type":"XYZ","url":"//s2maps-tiles.eu/wmts/1.0.0/s2cloudless-2024_3857/default/g/{z}/{y}/{x}.jpeg","projection":"EPSG:3857"},"visible":true},{"type":"Tile","properties":{"id":"OSM;:;EPSG:3857","title":"OSM Background"},"source":{"type":"XYZ","url":"//s2maps-tiles.eu/wmts/1.0.0/osm_3857/default/g/{z}/{y}/{x}.jpeg","projection":"EPSG:3857"},"visible":false},{"type":"Tile","properties":{"id":"terrain-light;:;EPSG:3857","title":"Terrain Light"},"source":{"type":"XYZ","url":"//s2maps-tiles.eu/wmts/1.0.0/terrain-light_3857/default/g/{z}/{y}/{x}.jpeg","projection":"EPSG:3857"},"visible":false}]},{"type":"Group","properties":{"id":"AnalysisGroup","title":"Data Layers"},"layers":[{"type":"Vector","properties":{"id":"trainvalfootprints","title":"Training & Validation Footprints (Train vs. Val)"},"source":{"type":"Vector","url":"https://raw.githubusercontent.com/ESA-eodashboards/eodashboard-narratives/e783762834882fe57394e1f773f6f79d4b1a62e3/assets/tdedring/TrainValRegions.geojson","format":"GeoJSON"},"visible":true,"style":{"stroke-color":["match",["get","split"],"train","#0077ff","val","#ff3300","#ff9900"],"stroke-width":2,"fill-color":["match",["get","split"],"train","rgba(0, 119, 255, 0.25)","val","rgba(255, 51, 0, 0.35)","rgba(255, 153, 0, 0.25)"]}}]},{"type":"Group","properties":{"id":"OverlayGroup","title":"Overlay Layers"},"layers":[{"type":"Tile","properties":{"id":"overlay_bright;:;EPSG:3857","title":"Overlay labels"},"source":{"type":"XYZ","url":"//s2maps-tiles.eu/wmts/1.0.0/overlay_base_bright_3857/default/g/{z}/{y}/{x}.png","projection":"EPSG:3857"}}]}]' zoom="2.1" center=[-10.569682342641302,7.8903138332408105] projection="EPSG:3857" animationOptions={duration:500}}-->
 #### Training & Validation Footprints
 Training (blue) and validation (red) footprints across the 20 regions. Validation areas are chosen to overlap training areas as little as possible.
 
 ## Model & Training
 
-### Model Architecture
+#### Model Architecture
 The model works in two stages:
 
 1. **Stage 1 – TerraMind foundation model**: TerraMind is a large neural network (~86 million parameters) pretrained by IBM and ESA on millions of co-registered optical, radar and elevation images. It turns the Sentinel-2, Sentinel-1 and DEM inputs into compact descriptions ("features") of the landscape. We keep TerraMind **frozen**, i.e. its pretrained knowledge is used as-is and not changed. Only a small decoder on top is trained to translate these features into a coarse canopy height map.
 2. **Stage 2 – Terrain-aware refiner**: A small convolutional network corrects the coarse map at full resolution using physically meaningful inputs: the Sentinel-2 and Sentinel-1 bands, six indices (NDVI, NDWI, VH − VV cross-polarization ratio, radar vegetation index, and NIR and VH texture), and four terrain features (elevation, local relief over ~3 km, and slope in x and y). It starts as a "do nothing" correction and learns adjustments during training. A second small output predicts the Ground Notch as an auxiliary task.
 
 
-### Training Strategy
+#### Training Strategy
 Training means repeatedly showing the model patches, measuring how far its prediction is from the BIOMASS label (the "loss"), and adjusting the trainable parts to reduce that error. Several choices address the noisy labels and the tendency of regression models to pull predictions towards the mean height:
 
 - **Height-balanced weighting**: Each pixel is weighted by how rare its height class is, so both low and tall forest count more. This counters a compressed height range, in which low forest is overestimated and tall forest underestimated.
@@ -92,7 +92,7 @@ Training means repeatedly showing the model patches, measuring how far its predi
 
 The model is trained for 12 epochs (passes over the training data), with a learning rate that decreases gradually towards zero. The version with the lowest validation RMSE (epoch 10) is kept.
 
-### Loss Function
+#### Loss Function
 During training, the model minimises a weighted sum of four terms. For every valid pixel *i*, *h<sub>i</sub>* is the BIOMASS canopy height and *ĥ<sub>i</sub>* the predicted height, both in metres.
 
 <style>
@@ -134,14 +134,14 @@ The height terms are averaged with a per-pixel weight *w<sub>i</sub>* = *b<sub>i
 </details>
 
 
-### Map Production
+#### Map Production
 Large areas are predicted in overlapping 256 × 256 pixel windows that are blended smoothly to avoid seams. Each window is predicted four times (original, flipped and rotated) and the results are averaged.
 
 
 
 
 ## Results
-### Validation on Unseen BIOMASS Scenes
+#### Validation on Unseen BIOMASS Scenes
 During training, the selected model (epoch 10) reached an RMSE of 9.16 m and an R² of 0.35 on the validation patches, and an RMSE of 8.85 m after aggregation to roughly the 200 m BIOMASS product resolution.
 
 The map below shows one of the unseen validation scenes, in the Amazon, step by step: the three inputs, the BIOMASS reference and the model prediction.
@@ -149,29 +149,29 @@ The map below shows one of the unseen validation scenes, in the Amazon, step by 
 
 ## Validation Scene: Amazon, Central Brazil <!--{ as="eox-map" mode="tour" }-->
 
-### <!--{ layers='[{"type":"Tile","properties":{"id":"cloudless-2024;:;EPSG:3857","title":"EOxCloudless 2024"},"source":{"type":"XYZ","url":"//s2maps-tiles.eu/wmts/1.0.0/s2cloudless-2024_3857/default/g/{z}/{y}/{x}.jpeg","projection":"EPSG:3857"},"visible":true},{"type":"Image","properties":{"id":"Amazon_Central_Brazil_s2","title":"Sentinel-2 input"},"source":{"type":"ImageStatic","url":"https://raw.githubusercontent.com/tdedring/eodashboard-narratives/refs/heads/tdedring/terramindbiomass/assets/tdedring/Amazon_S2.png","imageExtent":[-6443542.97,-732757.04,-6350363.04,-580001.53],"projection":"EPSG:3857","crossOrigin":"anonymous","interpolate":false},"visible":true}]' center=[-57.4648,-5.8856] zoom="9.1" projection="EPSG:3857" animationOptions={duration:500}}-->
+### <!--{ layers='[{"type":"Tile","properties":{"id":"cloudless-2024;:;EPSG:3857","title":"EOxCloudless 2024"},"source":{"type":"XYZ","url":"//s2maps-tiles.eu/wmts/1.0.0/s2cloudless-2024_3857/default/g/{z}/{y}/{x}.jpeg","projection":"EPSG:3857"},"visible":true},{"type":"Image","properties":{"id":"Amazon_Central_Brazil_s2","title":"Sentinel-2 input"},"source":{"type":"ImageStatic","url":"https://raw.githubusercontent.com/ESA-eodashboards/eodashboard-narratives/e783762834882fe57394e1f773f6f79d4b1a62e3/assets/tdedring/Amazon_S2.png","imageExtent":[-6443542.97,-732757.04,-6350363.04,-580001.53],"projection":"EPSG:3857","crossOrigin":"anonymous","interpolate":false},"visible":true}]' center=[-57.4648,-5.8856] zoom="9.1" projection="EPSG:3857" animationOptions={duration:500}}-->
 #### Sentinel-2 input
 True-colour composite (red, green, blue) of the 2026 quarterly Sentinel-2 mosaic of the BIOMASS acquisition quarter.
 
-### <!--{ layers='[{"type":"Tile","properties":{"id":"cloudless-2024;:;EPSG:3857","title":"EOxCloudless 2024"},"source":{"type":"XYZ","url":"//s2maps-tiles.eu/wmts/1.0.0/s2cloudless-2024_3857/default/g/{z}/{y}/{x}.jpeg","projection":"EPSG:3857"},"visible":true},{"type":"Image","properties":{"id":"Amazon_Central_Brazil_s1","title":"Sentinel-1 input"},"source":{"type":"ImageStatic","url":"https://raw.githubusercontent.com/tdedring/eodashboard-narratives/refs/heads/tdedring/terramindbiomass/assets/tdedring/Amazon_S1.png","imageExtent":[-6443542.97,-732757.04,-6350363.04,-580001.53],"projection":"EPSG:3857","crossOrigin":"anonymous","interpolate":false},"visible":true}]' center=[-57.4648,-5.8856] zoom="9.1" projection="EPSG:3857" animationOptions={duration:500}}-->
+### <!--{ layers='[{"type":"Tile","properties":{"id":"cloudless-2024;:;EPSG:3857","title":"EOxCloudless 2024"},"source":{"type":"XYZ","url":"//s2maps-tiles.eu/wmts/1.0.0/s2cloudless-2024_3857/default/g/{z}/{y}/{x}.jpeg","projection":"EPSG:3857"},"visible":true},{"type":"Image","properties":{"id":"Amazon_Central_Brazil_s1","title":"Sentinel-1 input"},"source":{"type":"ImageStatic","url":"https://raw.githubusercontent.com/ESA-eodashboards/eodashboard-narratives/e783762834882fe57394e1f773f6f79d4b1a62e3/assets/tdedring/Amazon_S1.png","imageExtent":[-6443542.97,-732757.04,-6350363.04,-580001.53],"projection":"EPSG:3857","crossOrigin":"anonymous","interpolate":false},"visible":true}]' center=[-57.4648,-5.8856] zoom="9.1" projection="EPSG:3857" animationOptions={duration:500}}-->
 #### Sentinel-1 input
 VV (red), VH (green) and VV/VH ratio (blue). Forests appear green because of strong volume scattering.
 
-### <!--{ layers='[{"type":"Tile","properties":{"id":"cloudless-2024;:;EPSG:3857","title":"EOxCloudless 2024"},"source":{"type":"XYZ","url":"//s2maps-tiles.eu/wmts/1.0.0/s2cloudless-2024_3857/default/g/{z}/{y}/{x}.jpeg","projection":"EPSG:3857"},"visible":true},{"type":"Image","properties":{"id":"Amazon_Central_Brazil_dem","title":"Copernicus DEM input"},"source":{"type":"ImageStatic","url":"https://raw.githubusercontent.com/tdedring/eodashboard-narratives/refs/heads/tdedring/terramindbiomass/assets/tdedring/Amazon_DEM.png","imageExtent":[-6443542.97,-732757.04,-6350363.04,-580001.53],"projection":"EPSG:3857","crossOrigin":"anonymous","interpolate":false},"visible":true}]' center=[-57.4648,-5.8856] zoom="9.1" projection="EPSG:3857" animationOptions={duration:500}}-->
+### <!--{ layers='[{"type":"Tile","properties":{"id":"cloudless-2024;:;EPSG:3857","title":"EOxCloudless 2024"},"source":{"type":"XYZ","url":"//s2maps-tiles.eu/wmts/1.0.0/s2cloudless-2024_3857/default/g/{z}/{y}/{x}.jpeg","projection":"EPSG:3857"},"visible":true},{"type":"Image","properties":{"id":"Amazon_Central_Brazil_dem","title":"Copernicus DEM input"},"source":{"type":"ImageStatic","url":"https://raw.githubusercontent.com/ESA-eodashboards/eodashboard-narratives/e783762834882fe57394e1f773f6f79d4b1a62e3/assets/tdedring/Amazon_DEM.png","imageExtent":[-6443542.97,-732757.04,-6350363.04,-580001.53],"projection":"EPSG:3857","crossOrigin":"anonymous","interpolate":false},"visible":true}]' center=[-57.4648,-5.8856] zoom="9.1" projection="EPSG:3857" animationOptions={duration:500}}-->
 #### Copernicus DEM input
 Elevation from 59 m to 252 m, shown with hillshading.
 
-### <!--{ layers='[{"type":"Tile","properties":{"id":"cloudless-2024;:;EPSG:3857","title":"EOxCloudless 2024"},"source":{"type":"XYZ","url":"//s2maps-tiles.eu/wmts/1.0.0/s2cloudless-2024_3857/default/g/{z}/{y}/{x}.jpeg","projection":"EPSG:3857"},"visible":true},{"type":"Image","properties":{"id":"Amazon_Central_Brazil_fh_gt","title":"BIOMASS canopy height"},"source":{"type":"ImageStatic","url":"https://raw.githubusercontent.com/tdedring/eodashboard-narratives/refs/heads/tdedring/terramindbiomass/assets/tdedring/Amazon_Height_BIOMASS.png","imageExtent":[-6443542.97,-732757.04,-6350363.04,-580001.53],"projection":"EPSG:3857","crossOrigin":"anonymous","interpolate":false},"visible":true}]' center=[-57.4648,-5.8856] zoom="9.1" projection="EPSG:3857" animationOptions={duration:500}}-->
+### <!--{ layers='[{"type":"Tile","properties":{"id":"cloudless-2024;:;EPSG:3857","title":"EOxCloudless 2024"},"source":{"type":"XYZ","url":"//s2maps-tiles.eu/wmts/1.0.0/s2cloudless-2024_3857/default/g/{z}/{y}/{x}.jpeg","projection":"EPSG:3857"},"visible":true},{"type":"Image","properties":{"id":"Amazon_Central_Brazil_fh_gt","title":"BIOMASS canopy height"},"source":{"type":"ImageStatic","url":"https://raw.githubusercontent.com/ESA-eodashboards/eodashboard-narratives/e783762834882fe57394e1f773f6f79d4b1a62e3/assets/tdedring/Amazon_Height_BIOMASS.png","imageExtent":[-6443542.97,-732757.04,-6350363.04,-580001.53],"projection":"EPSG:3857","crossOrigin":"anonymous","interpolate":false},"visible":true}]' center=[-57.4648,-5.8856] zoom="9.1" projection="EPSG:3857" animationOptions={duration:500}}-->
 #### BIOMASS canopy height
 The P-band BIOMASS Level-2A canopy height used as reference.
 
-<img src="https://raw.githubusercontent.com/tdedring/eodashboard-narratives/refs/heads/tdedring/terramindbiomass/assets/tdedring/Amazon_Legend_Height.png" width="300"/>
+<img src="https://raw.githubusercontent.com/ESA-eodashboards/eodashboard-narratives/e783762834882fe57394e1f773f6f79d4b1a62e3/assets/tdedring/Amazon_Legend_Height.png" width="300"/>
 
-### <!--{ layers='[{"type":"Tile","properties":{"id":"cloudless-2024;:;EPSG:3857","title":"EOxCloudless 2024"},"source":{"type":"XYZ","url":"//s2maps-tiles.eu/wmts/1.0.0/s2cloudless-2024_3857/default/g/{z}/{y}/{x}.jpeg","projection":"EPSG:3857"},"visible":true},{"type":"Image","properties":{"id":"Amazon_Central_Brazil_fh_pred","title":"Predicted canopy height"},"source":{"type":"ImageStatic","url":"https://raw.githubusercontent.com/tdedring/eodashboard-narratives/refs/heads/tdedring/terramindbiomass/assets/tdedring/Amazon_Height_Predicted.png","imageExtent":[-6443542.97,-732757.04,-6350363.04,-580001.53],"projection":"EPSG:3857","crossOrigin":"anonymous","interpolate":false},"visible":true}]' center=[-57.4648,-5.8856] zoom="9.1" projection="EPSG:3857" animationOptions={duration:500}}-->
+### <!--{ layers='[{"type":"Tile","properties":{"id":"cloudless-2024;:;EPSG:3857","title":"EOxCloudless 2024"},"source":{"type":"XYZ","url":"//s2maps-tiles.eu/wmts/1.0.0/s2cloudless-2024_3857/default/g/{z}/{y}/{x}.jpeg","projection":"EPSG:3857"},"visible":true},{"type":"Image","properties":{"id":"Amazon_Central_Brazil_fh_pred","title":"Predicted canopy height"},"source":{"type":"ImageStatic","url":"https://raw.githubusercontent.com/ESA-eodashboards/eodashboard-narratives/e783762834882fe57394e1f773f6f79d4b1a62e3/assets/tdedring/Amazon_Height_Predicted.png","imageExtent":[-6443542.97,-732757.04,-6350363.04,-580001.53],"projection":"EPSG:3857","crossOrigin":"anonymous","interpolate":false},"visible":true}]' center=[-57.4648,-5.8856] zoom="9.1" projection="EPSG:3857" animationOptions={duration:500}}-->
 #### Predicted canopy height
 The model's prediction from Sentinel-2, Sentinel-1 and DEM only, on the same colour scale. Agreement with BIOMASS: RMSE 6.5 m, bias +1.2 m, r = 0.43. The large-scale pattern is reproduced, but the prediction is smoother than the BIOMASS label.
 
-<img src="https://raw.githubusercontent.com/tdedring/eodashboard-narratives/refs/heads/tdedring/terramindbiomass/assets/tdedring/Amazon_Legend_Height.png" width="300"/>
+<img src="https://raw.githubusercontent.com/ESA-eodashboards/eodashboard-narratives/e783762834882fe57394e1f773f6f79d4b1a62e3/assets/tdedring/Amazon_Legend_Height.png" width="300"/>
 
 
 ## Validation Across All Unseen Scenes
@@ -206,6 +206,10 @@ Hover over a metric name in the table for a short explanation. Negative R² valu
 | **[Copernicus DEM GLO-30](https://registry.opendata.aws/copernicus-dem/)** | Dataset | ESA / Copernicus (AWS Open Data) | 30 m global elevation used for elevation, relief and slope. |
 | **[IBM/ESA TerraMind v1](https://huggingface.co/ibm-esa-geospatial)** | Foundation Model | IBM Research & ESA Φ-lab | Pretrained multimodal Earth observation foundation model, used frozen via TerraTorch. |
 | **[EO Dashboard](https://eodashboard.org/explore/?x=15.0000&y=48.0000&z=4.0000&datetime=2025-09-19&template=expert)** | Platform / Web Tool | EO Dashboard Consortium (ESA, NASA, JAXA) | Base layers and tools for interactive exploration of Earth observation indicators. |
+
+#### Notebook
+Access the notebook to reproduce the study workflow.
+<iframe width="100%" height="600" src="" frameborder="0"></iframe>
 
 #### References
 - **ESA BIOMASS Mission**: Quegan, S., et al. (2019). The European Space Agency BIOMASS mission: Measuring forest above-ground biomass from space. *Remote Sensing of Environment*, 227, 44–60. https://doi.org/10.1016/j.rse.2019.03.032
