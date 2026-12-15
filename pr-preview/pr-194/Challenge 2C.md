@@ -1,3 +1,12 @@
+---
+cover-image: https://images.unsplash.com/photo-1773160063998-d4f9560ae5ad?q=80&w=1632&auto=format&fit=crop&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D](https://media.istockphoto.com/id/636399938/it/foto/paesaggio-urbano-di-torino-allalba.jpg?s=612x612&w=0&k=20&c=yemCm6bo7EFGa_CcPZfKIZ5lNfNY7e3tjfi-xITU0hU=
+date: 2026-08-01
+theme: Atmopshere
+tags: Urban, Heat
+official: false
+collections: collectionIdentifier1, collectionIdentifier2
+---
+
 # Mapping urban heat exposure and vulnerability using EO data <!--{ as="img" mode="hero" src="https://media.istockphoto.com/id/636399938/it/foto/paesaggio-urbano-di-torino-allalba.jpg?s=612x612&w=0&k=20&c=yemCm6bo7EFGa_CcPZfKIZ5lNfNY7e3tjfi-xITU0hU=" }-->
 #### 
 
@@ -173,6 +182,11 @@ The used datasets were:
 | 📍 **Geospatial & Vector Data** | [Geoportale Piemonte](https://igr.piemonte.it/) | District boundaries, urban green areas, population by age and district. *(Città di Torino open geodata CC BY 4.0)* |
 | | [OpenStreetMap](https://osmnx.readthedocs.io)| Hospitals, schools, elderly-care facility locations. *(OSM contributors, via Overpass API)* |
 | 💻 **Platforms / Tools** | [EO Dashboard](https://eodashboard.org/explore/?x=7.6869&y=45.0703&z=10.0000&datetime=2026-08-13&template=expert) | Base layers and visualization tools for interactive exploration. *(EO Dashboard Consortium: ESA, NASA, JAXA)* |
+
+### Notebook
+Access the notebook to reproduce the study workflow.
+<iframe width="100%" height="600" src="https://esa-eodashboards.github.io/eodashboard-notebooks/notebooks/science-hub-challenge-september-2026/team4-challenge2c-heatvulnerability-turin/" frameborder="0"></iframe>
+
 ### References
 * **Beretta, S. (2026, August 4).** *Meteo oggi 4 agosto: bollino rosso in 25 città su 27, punte di 41°C*. Quotidiano Motori.
 
