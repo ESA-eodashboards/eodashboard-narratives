@@ -66,13 +66,13 @@ Sentinel-2 comes from the 2026 quarterly mosaic of the BIOMASS acquisition quart
 About 15% of each region is held out for validation, chosen so that validation and training pixels overlap as little as possible. Within each region, BIOMASS scenes with overlapping footprints are grouped, and whole groups go to validation, which gives zero pixel overlap. Where all scenes of a region overlap into one group, the region is instead divided into 0.5° grid cells and whole cells are held out. No patch is discarded.
 
 
-## Earth observations <!--{ as="eox-map" mode="tour" }-->
+## Use cases <!--{ as="eox-map" mode="tour" }-->
 
 ### <!--{ layers='[{"type":"Group","properties":{"id":"BaseLayersGroup","title":"Base Layers"},"layers":[{"type":"Tile","properties":{"id":"cloudless-2024;:;EPSG:3857","title":"EOxCloudless 2024"},"source":{"type":"XYZ","url":"//s2maps-tiles.eu/wmts/1.0.0/s2cloudless-2024_3857/default/g/{z}/{y}/{x}.jpeg","projection":"EPSG:3857"},"visible":true},{"type":"Tile","properties":{"id":"OSM;:;EPSG:3857","title":"OSM Background"},"source":{"type":"XYZ","url":"//s2maps-tiles.eu/wmts/1.0.0/osm_3857/default/g/{z}/{y}/{x}.jpeg","projection":"EPSG:3857"},"visible":false},{"type":"Tile","properties":{"id":"terrain-light;:;EPSG:3857","title":"Terrain Light"},"source":{"type":"XYZ","url":"//s2maps-tiles.eu/wmts/1.0.0/terrain-light_3857/default/g/{z}/{y}/{x}.jpeg","projection":"EPSG:3857"},"visible":false}]},{"type":"Group","properties":{"id":"AnalysisGroup","title":"Data Layers"},"layers":[{"type":"Vector","properties":{"id":"trainvalfootprints","title":"Training & Validation Footprints (Train vs. Val)"},"source":{"type":"Vector","url":"https://raw.githubusercontent.com/ESA-eodashboards/eodashboard-narratives/e783762834882fe57394e1f773f6f79d4b1a62e3/assets/tdedring/TrainValRegions.geojson","format":"GeoJSON"},"visible":true,"style":{"stroke-color":["match",["get","split"],"train","#0077ff","val","#ff3300","#ff9900"],"stroke-width":2,"fill-color":["match",["get","split"],"train","rgba(0, 119, 255, 0.25)","val","rgba(255, 51, 0, 0.35)","rgba(255, 153, 0, 0.25)"]}}]},{"type":"Group","properties":{"id":"OverlayGroup","title":"Overlay Layers"},"layers":[{"type":"Tile","properties":{"id":"overlay_bright;:;EPSG:3857","title":"Overlay labels"},"source":{"type":"XYZ","url":"//s2maps-tiles.eu/wmts/1.0.0/overlay_base_bright_3857/default/g/{z}/{y}/{x}.png","projection":"EPSG:3857"}}]}]' zoom="2.1" center=[-10.569682342641302,7.8903138332408105] projection="EPSG:3857" animationOptions={duration:500}}-->
 #### Training & Validation Footprints
 Training (blue) and validation (red) footprints across the 20 regions. Validation areas are chosen to overlap training areas as little as possible.
 
-## Model & Training
+### Model & Training
 
 #### Model Architecture
 The model works in two stages:
@@ -140,14 +140,14 @@ Large areas are predicted in overlapping 256 × 256 pixel windows that are blend
 
 
 
-## Results
+### Results
 #### Validation on Unseen BIOMASS Scenes
 During training, the selected model (epoch 10) reached an RMSE of 9.16 m and an R² of 0.35 on the validation patches, and an RMSE of 8.85 m after aggregation to roughly the 200 m BIOMASS product resolution.
 
 The map below shows one of the unseen validation scenes, in the Amazon, step by step: the three inputs, the BIOMASS reference and the model prediction.
 
 
-## Validation Scene: Amazon, Central Brazil <!--{ as="eox-map" mode="tour" }-->
+## Results <!--{ as="eox-map" mode="tour" }-->
 
 ### <!--{ layers='[{"type":"Tile","properties":{"id":"cloudless-2024;:;EPSG:3857","title":"EOxCloudless 2024"},"source":{"type":"XYZ","url":"//s2maps-tiles.eu/wmts/1.0.0/s2cloudless-2024_3857/default/g/{z}/{y}/{x}.jpeg","projection":"EPSG:3857"},"visible":true},{"type":"Image","properties":{"id":"Amazon_Central_Brazil_s2","title":"Sentinel-2 input"},"source":{"type":"ImageStatic","url":"https://raw.githubusercontent.com/ESA-eodashboards/eodashboard-narratives/e783762834882fe57394e1f773f6f79d4b1a62e3/assets/tdedring/Amazon_S2.png","imageExtent":[-6443542.97,-732757.04,-6350363.04,-580001.53],"projection":"EPSG:3857","crossOrigin":"anonymous","interpolate":false},"visible":true}]' center=[-57.4648,-5.8856] zoom="9.1" projection="EPSG:3857" animationOptions={duration:500}}-->
 #### Sentinel-2 input
@@ -174,7 +174,7 @@ The model's prediction from Sentinel-2, Sentinel-1 and DEM only, on the same col
 <img src="https://raw.githubusercontent.com/ESA-eodashboards/eodashboard-narratives/e783762834882fe57394e1f773f6f79d4b1a62e3/assets/tdedring/Amazon_Legend_Height.png" width="300"/>
 
 
-## Validation Across All Unseen Scenes
+### Validation Across All Unseen Scenes
 The model is then evaluated on one complete BIOMASS scene per region that was never part of the training data. Metrics are computed at the ~92 m pixel level against the BIOMASS label (0–75 m), without geographic coordinates. Bias is prediction minus BIOMASS.
 
 | Validation Region | <span class="lf-term" tabindex="0" title="𝗥𝗼𝗼𝘁-𝗺𝗲𝗮𝗻-𝘀𝗾𝘂𝗮𝗿𝗲 𝗲𝗿𝗿𝗼𝗿&#10;Typical size of the difference between predicted and BIOMASS height; large errors count more than small ones.&#10;&#10;RMSE = √( mean[ (ĥᵢ − hᵢ)² ] )&#10;ĥᵢ: predicted height · hᵢ: BIOMASS height, over all valid pixels of the scene">RMSE (m)</span> | <span class="lf-term" tabindex="0" title="𝗠𝗲𝗮𝗻 𝗮𝗯𝘀𝗼𝗹𝘂𝘁𝗲 𝗲𝗿𝗿𝗼𝗿&#10;Average size of the difference between predicted and BIOMASS height, regardless of its sign; less affected by single large errors than RMSE.&#10;&#10;MAE = mean[ &#124;ĥᵢ − hᵢ&#124; ]&#10;ĥᵢ: predicted height · hᵢ: BIOMASS height, over all valid pixels of the scene">MAE (m)</span> | <span class="lf-term" tabindex="0" title="𝗕𝗶𝗮𝘀 (𝗺𝗲𝗮𝗻 𝗲𝗿𝗿𝗼𝗿)&#10;Average difference between predicted and BIOMASS height: positive values mean the model overestimates, negative values that it underestimates.&#10;&#10;Bias = mean[ ĥᵢ − hᵢ ]&#10;ĥᵢ: predicted height · hᵢ: BIOMASS height, over all valid pixels of the scene">Bias (m)</span> | <span class="lf-term" tabindex="0" title="𝗖𝗼𝗲𝗳𝗳𝗶𝗰𝗶𝗲𝗻𝘁 𝗼𝗳 𝗱𝗲𝘁𝗲𝗿𝗺𝗶𝗻𝗮𝘁𝗶𝗼𝗻&#10;Share of the variation in BIOMASS height that the prediction explains: 1 is perfect, 0 is no better than the scene's mean height, negative is worse.&#10;&#10;R² = 1 − Σ(ĥᵢ − hᵢ)² / Σ(hᵢ − h̄)²&#10;ĥᵢ: predicted height · hᵢ: BIOMASS height, over all valid pixels of the scene">R²</span> | <span class="lf-term" tabindex="0" title="𝗣𝗲𝗮𝗿𝘀𝗼𝗻 𝗰𝗼𝗿𝗿𝗲𝗹𝗮𝘁𝗶𝗼𝗻&#10;How consistently predicted and BIOMASS heights rise and fall together (−1 to 1), regardless of any constant offset.&#10;&#10;r = cov(ĥ, h) / (σ_ĥ · σ_h)&#10;ĥᵢ: predicted height · hᵢ: BIOMASS height, over all valid pixels of the scene">r</span> | <span class="lf-term" tabindex="0" title="𝗧𝗮𝗹𝗹-𝗰𝗮𝗻𝗼𝗽𝘆 𝗯𝗶𝗮𝘀&#10;Bias computed only over pixels where BIOMASS height exceeds 20 m; negative values show that tall forest is underestimated.&#10;&#10;Bias = mean[ ĥᵢ − hᵢ ] over pixels with hᵢ > 20 m&#10;ĥᵢ: predicted height · hᵢ: BIOMASS height, over all valid pixels of the scene">Bias, tall canopy > 20 m (m)</span> |
