@@ -214,22 +214,28 @@ Despite these challenges, Sentinel-5P/TROPOMI offers important advantages for ur
 The risk-priority maps show the value of combining satellite-derived NO<sub>2</sub> information with population density and the proportion of vulnerable residents. The resulting index should be interpreted as a relative spatial prioritisation tool rather than as a direct estimate of personal exposure or a substitute for regulatory ground stations. Nevertheless, it can help identify populated urban locations where elevated pollution patterns overlap with a higher concentration of potentially vulnerable residents. This information can support more targeted mitigation strategies, including traffic-management measures, local emission-reduction actions, the placement of additional ground-monitoring stations, and interventions designed to reduce exposure among vulnerable groups. Overall, the approach demonstrates how daily, large-area TROPOMI observations can complement conventional monitoring and provide an accessible, scalable basis for urban air-pollution risk assessment.
 
 ## Open Science
-Hassaan, M.A., Abdallah, S.M., Shalaby, ES.A. et al. Assessing vulnerability of densely populated areas to air pollution using Sentinel-5P imageries: a case study of the Nile Delta, Egypt. Sci Rep 13, 17406 (2023). [https://doi.org/10.1038/s41598-023-44186-4](https://doi.org/10.1038/s41598-023-44186-4)
 
-European Environment Agency - Air pollution: [https://www.eea.europa.eu/en/topics/in-depth/air-pollution](https://www.eea.europa.eu/en/topics/in-depth/air-pollution)
+| **Name** | **Type** | **Agency / Provider** | **Description / Usage** |
+| --- | --- | --- | --- |
+| **[Sentinel-5P TROPOMI Level-2 NO₂](https://sentinels.copernicus.eu/data-products/-/asset_publisher/fp37fc19FN8F/content/sentinel-5-precursor-level-2-nitrogen-dioxide)** | Dataset | ESA / Copernicus | Tropospheric NO₂ column (mol/m²), 3.5 × 5.5 km, near-daily, October 2024 – September 2025. Main hazard layer, rebinned to a 1 × 1 km grid and averaged into 14 weekday groups for the hot and cold periods. |
+| **[Copernicus Data Space Ecosystem](https://dataspace.copernicus.eu/)** | Data Access Platform | ESA / Copernicus | Source of the Sentinel-5P NO₂ files. |
+| **[S5P-PAL Data Portal](https://data-portal.s5p-pal.com)** | Data Access Platform | ESA / S5P Product Algorithm Laboratory | Reprocessed Sentinel-5P products, referenced for the NO₂ time series. |
+| **[Resident population by municipality](https://www.dati.lombardia.it/Statistica/CITTA-METROPOLITANA-MILANO-Popolazione-residente-t/excw-2uuh/about_data)** | Dataset | Regione Lombardia | Population by age for each "comune" of the Metropolitan City of Milan. Used for total population and residents aged 80+. |
+| **[Demographic characteristics by neighbourhood](https://dati.comune.milano.it/dataset/ds205-sociale-caratteristiche-demografiche-territoriali-quartiere)** | Dataset | Comune di Milano | Total population and residents aged 80+ for each "quartiere" of the city of Milan. |
+| **[Administrative boundaries](https://www.istat.it/notizia/confini-delle-unita-amministrative-a-fini-statistici-al-1-gennaio-2018-2/)** | Dataset | ISTAT | Municipal ("comuni") boundaries used to clip the NO₂ data and aggregate the population data. |
+| **[Neighbourhood boundaries (NIL)](https://dati.comune.milano.it/dataset/ds964-nil-vigenti-pgt-2030)** | Dataset | Comune di Milano | "Quartieri" boundaries giving finer spatial units within the city of Milan. |
+| **[Air quality station catalogue](https://www.dati.lombardia.it/Ambiente/Stazioni-qualit-dell-aria/ib47-atvt/about_data)** | Dataset | Regione Lombardia / ARPA Lombardia | Station locations and metadata, linked to the sensor data by station ID. |
+| **[Hourly NO₂ station measurements](https://www.arpalombardia.it/temi-ambientali/aria/form-richiesta-dati-stazioni-fisse/)** | Dataset | ARPA Lombardia | Surface NO₂ (µg/m³) from nine ground stations, averaged within ±1 hour of each overpass to validate Sentinel-5P (R² = 0.76). |
+| **[HARP](https://github.com/stcorp/harp)** | Software | S[&]T / ESA Atmospheric Toolbox | Used to select the orbits covering Milan, read the Level-2 files and rebin them to the common 1 km grid (`bin_spatial`). |
+| **[QGIS](https://qgis.org)** | Software | QGIS project (open source) | Zonal statistics computing the area-weighted mean NO₂ for each district. |
 
-European Environment Agency - Mortality attributable to long-term exposure to NO2, 2023
-[https://www.eea.europa.eu/en/analysis/publications/harm-to-human-health-from-air-pollution-burden-of-disease-status-2025/mortality-attributable-exposure-no2](https://www.eea.europa.eu/en/analysis/publications/harm-to-human-health-from-air-pollution-burden-of-disease-status-2025/mortality-attributable-exposure-no2)
+### References
 
-S5P-PAL Data Portal: [https://data-portal.s5p-pal.com](https://data-portal.s5p-pal.com)
-
-Copernicus Sentinel-5P data products: [https://sentinels.copernicus.eu/data-products/-/asset_publisher/fp37fc19FN8F/content/sentinel-5-precursor-level-2-nitrogen-dioxide](https://sentinels.copernicus.eu/data-products/-/asset_publisher/fp37fc19FN8F/content/sentinel-5-precursor-level-2-nitrogen-dioxide)
-
-[S[&]T, & ESA. HARP [Computer software]: [https://github.com/stcorp/harp](https://github.com/stcorp/harp)
-
-Atmospheric Toolbox - Use Cases: [https://atmospherictoolbox.org/usecases/](https://atmospherictoolbox.org/usecases/)
-
-Serco Italia SPA (2019). Air Quality Monitoring with Sentinel-5p (version 1.1): [https://eo4society.esa.int/wp-content/uploads/2022/01/ATMO01_AirQuality_Monitoring.pdf](https://eo4society.esa.int/wp-content/uploads/2022/01/ATMO01_AirQuality_Monitoring.pdf)
+1. Hassaan, M. A., Abdallah, S. M., Shalaby, E. A. et al. (2023). Assessing vulnerability of densely populated areas to air pollution using Sentinel-5P imageries: a case study of the Nile Delta, Egypt. *Scientific Reports*, 13, 17406. https://doi.org/10.1038/s41598-023-44186-4
+2. European Environment Agency. *Air pollution*. https://www.eea.europa.eu/en/topics/in-depth/air-pollution
+3. European Environment Agency (2025). *Mortality attributable to long-term exposure to NO₂, 2023*. https://www.eea.europa.eu/en/analysis/publications/harm-to-human-health-from-air-pollution-burden-of-disease-status-2025/mortality-attributable-exposure-no2
+4. Serco Italia SPA (2019). *Air Quality Monitoring with Sentinel-5P* (version 1.1). ESA EO4Society. https://eo4society.esa.int/wp-content/uploads/2022/01/ATMO01_AirQuality_Monitoring.pdf
+5. Atmospheric Toolbox. *Use cases*. https://atmospherictoolbox.org/usecases/
 
 ## Contributors
 Afshin Moazzam, Haipeng Zhu, Sveva Zanetti, Zacharias Lagouros and Zoi Giakati
