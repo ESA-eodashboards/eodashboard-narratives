@@ -240,7 +240,7 @@ Overall, the results highlight the potential of Biomass P-band SAR for observing
 
 #### Notebook
 Access the notebook to reproduce the study workflow.
-<iframe width="100%" height="600" src="" frameborder="0"></iframe>
+<iframe width="100%" height="600" src="https://esa-eodashboards.github.io/eodashboard-notebooks/notebooks/science-hub-challenge-november-2026/sciencehubchallengenov2026-notebook-team-biomass/" frameborder="0"></iframe>
 
 #### References
 
