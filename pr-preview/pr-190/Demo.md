@@ -85,7 +85,7 @@ Since 6 August 2019, NO₂ data are available with a spatial resolution of 3.5 x
     -   Station data: https://www.dati.lombardia.it/Ambiente/Stazioni-qualit-dell-aria/ib47-atvt/about_data
     -   Sensor data: https://www.arpalombardia.it/temi-ambientali/aria/form-richiesta-dati-stazioni-fisse/
 
-## Methodology workflow
+### Methodology workflow
 The analysis focuses on the data from 01/10/2024 to 30/09/2025 over the metropolitan area of Milano.
 Since NO₂ is more problematic in winter than in summer, the study is divided in two periods:
 - Hot months: from April to Semptember
