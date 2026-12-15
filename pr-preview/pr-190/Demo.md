@@ -229,6 +229,10 @@ The risk-priority maps show the value of combining satellite-derived NO<sub>2</s
 | **[HARP](https://github.com/stcorp/harp)** | Software | S[&]T / ESA Atmospheric Toolbox | Used to select the orbits covering Milan, read the Level-2 files and rebin them to the common 1 km grid (`bin_spatial`). |
 | **[QGIS](https://qgis.org)** | Software | QGIS project (open source) | Zonal statistics computing the area-weighted mean NO₂ for each district. |
 
+### Notebook
+Access the notebook to reproduce the study workflow.
+<iframe width="100%" height="600" src="https://esa-eodashboards.github.io/eodashboard-notebooks/notebooks/science-hub-challenge-september-2026/challenge1c-final-1/" frameborder="0"></iframe>
+
 ### References
 
 1. Hassaan, M. A., Abdallah, S. M., Shalaby, E. A. et al. (2023). Assessing vulnerability of densely populated areas to air pollution using Sentinel-5P imageries: a case study of the Nile Delta, Egypt. *Scientific Reports*, 13, 17406. https://doi.org/10.1038/s41598-023-44186-4
