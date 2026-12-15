@@ -8,7 +8,7 @@ official: false
 ---
 
 # Raging Fires and Back to Baseline? Tracking vegetation resilience from space <!--{ as="img" mode="hero" src="https://climate.esa.int/media/images/Fire-CCI-banner_1920.min-1280x200.format-jpeg.jpg" }-->
-#### <span style="color: orange; font-size: 0.9em;">Authors: Jakob Everke¹, Kyzer Gerez¹ and Jonas Siethoff²</span><br><span style="color: white; font-size: 0.8em; font-weight: normal;">¹TU Wien ²Ruhr University Bochum</span>
+#### <span style="color: white; font-size: 0.9em;">Authors: Jakob Everke¹, Kyzer Gerez¹ and Jonas Siethoff²</span><br><span style="color: white; font-size: 0.8em; font-weight: normal;">¹TU Wien ²Ruhr University Bochum</span>
 
 ## 
 *This story is based on results from the Science Hub Challenges organised and hosted by ESA's ESRIN Science Hub in **November 2026**. It was developed by a team from **TU Wien** and **Ruhr University Bochum**.*
