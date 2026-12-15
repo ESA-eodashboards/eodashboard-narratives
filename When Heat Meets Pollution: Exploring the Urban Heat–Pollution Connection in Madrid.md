@@ -422,11 +422,10 @@ The following table lists the datasets and the mapping and publication services 
 | [Earth Observation Dashboard](https://eodashboard.org/) | Storytelling and visualisation platform | ESA / NASA / JAXA | Dashboard platform targeted by this Markdown story and its interactive map configuration. |
 | [EO Dashboard narratives repository](https://github.com/ESA-eodashboards/eodashboard-narratives) | Asset-hosting repository | ESA-eodashboards / GitHub | Hosts the image and animation assets linked throughout this story. |
 
-### Reproducibility
-
+### Notebook
 The analysis uses a common 1 km grid in ETRS89 / UTM zone 30N (EPSG:25830), the Europe/Madrid time zone, and the daytime and nighttime windows documented in Data and Methods.
-
-<!-- Before publication: add the actual analysis notebook/code repository and processing platform, including links and software versions. Confirm the exact CAMS product and vertical level, Sentinel-2 processing level, Sentinel-5P Level-3 source, and study-boundary source. These details were not identified in the supplied draft; no platform or repository has been assumed. -->
+Access the notebook to reproduce the study workflow.
+<iframe width="100%" height="600" src="https://esa-eodashboards.github.io/eodashboard-notebooks/notebooks/science-hub-challenge-september-2026/team2-final-notebook/" frameborder="0"></iframe>
 
 ### References
 
