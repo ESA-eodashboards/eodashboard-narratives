@@ -1,14 +1,13 @@
 ---
 cover-image: https://raw.githubusercontent.com/ESA-eodashboards/eodashboard-narratives/89c699125d9c76a3a02b0a52d76c74bde174dc36/assets/thmimif/titleimage-1795163269394.jpg
-date: 2025-01-01
-theme: theme_name
-tags: some,tags
-official: false
+date: 2026-11-20
+theme: biomass
+tags: ENSO, Vegetation, GPP, NDVI, NIRv, ScienceHub
 
 ---
 
 # Vegetation response to atmosphere-ocean circulations <!--{ as="img" mode="hero" src="https://raw.githubusercontent.com/ESA-eodashboards/eodashboard-narratives/89c699125d9c76a3a02b0a52d76c74bde174dc36/assets/thmimif/titleimage-1795163269394.jpg" }-->
-#### <span style="color: orange; font-size: 0.9em;">Authors: Theresa Mimi Freiß¹, Thomas Himmer¹ and Fabian Unterasinger¹</span><br><span style="color: white; font-size: 0.8em; font-weight: normal;">¹Vienna University of Technology</span>
+#### <span style="color: white; font-size: 0.9em;">Authors: Theresa Mimi Freiß¹, Thomas Himmer¹ and Fabian Unterasinger¹</span><br><span style="color: white; font-size: 0.8em; font-weight: normal;">¹Vienna University of Technology</span>
 
 ## 
 *This story is based on results from the Science Hub Challenges organised and hosted by ESA's ESRIN Science Hub in **November 2026**. It was developed by a team from the **Vienna University of Technology**.*
@@ -25,7 +24,7 @@ Atmosphere-ocean circulations significantly impact our environmental and socioec
 This study aims to quantify the impact of ENSO phases (La Niña and El Niño) on vegetation dynamics compared to neutral baseline conditions. 
 By analyzing timeseries of climate oscillation indices alongside vegetation specific Earth observation data, we seek to identify the spatio-temporal scales at which vegetation exhibits a response to ENSO-driven forcing.
 
-## Earth observations <!--{ as="eox-map" mode="tour" }-->
+### Earth observations <!--{ as="eox-map" mode="tour" }-->
 
 ### <!--{ layers='[{"type":"Group","properties":{"id":"BaseLayersGroup","title":"Base Layers"},"layers":[{"type":"Tile","properties":{"id":"cloudless-2024;:;EPSG:3857","title":"EOxCloudless 2024"},"source":{"type":"XYZ","url":"//s2maps-tiles.eu/wmts/1.0.0/s2cloudless-2024_3857/default/g/{z}/{y}/{x}.jpeg","projection":"EPSG:3857"},"visible":true},{"type":"Tile","properties":{"id":"OSM;:;EPSG:3857","title":"OSM Background"},"source":{"type":"XYZ","url":"//s2maps-tiles.eu/wmts/1.0.0/osm_3857/default/g/{z}/{y}/{x}.jpeg","projection":"EPSG:3857"},"visible":false},{"type":"Tile","properties":{"id":"terrain-light;:;EPSG:3857","title":"Terrain Light"},"source":{"type":"XYZ","url":"//s2maps-tiles.eu/wmts/1.0.0/terrain-light_3857/default/g/{z}/{y}/{x}.jpeg","projection":"EPSG:3857"},"visible":false},{"type":"Group","properties":{"id":"AnalysisGroup","title":"Data Layers"},"layers":[{"type":"Tile","properties":{"id":"ESDC_gross_primary_productivity;:;2021-12-23T00:00:00Z;:;xcube tiles;:;EPSG:3857","title":"xcube tiles"},"source":{"type":"XYZ","url":"https://api.earthsystemdatalab.net/api/tiles/esdc/gross_primary_productivity/{z}/{y}/{x}?crs=EPSG:3857&time=2021-12-23T00:00:00Z&vmin=0&vmax=1&cbar=RdYlGn","projection":"EPSG:3857"}},{"type":"Group","properties":{"id":"OverlayGroup","title":"Overlay Layers"},"layers":[{"type":"Tile","properties":{"id":"overlay_bright;:;EPSG:3857","title":"Overlay labels"},"source":{"type":"XYZ","url":"//s2maps-tiles.eu/wmts/1.0.0/overlay_base_bright_3857/default/g/{z}/{y}/{x}.png","projection":"EPSG:3857"}}]}]}]}]' zoom="2.6456584324087107" center=[15.569682342641302,7.8903138332408105] projection="" animationOptions={duration:1000}}-->
 #### Global scale
@@ -151,20 +150,20 @@ All processing workflows and data analysis scripts are developed within an open-
 
 | **Name** | **Type** | **Agency / Provider** | **Description / Usage** |
 | --- | --- | --- | --- |
-| **[RONI](https://www.ncei.noaa.gov/access/monitoring/enso/sst#roni)** | Dataset | NOAA | Climate Oscillation Indices |
-| **[ESDC](https://earthsystemdatalab.net/guide/data/pre-generated/ESDC/)** | Dataset | DeepESDL | Vegetation Indices |
-| **[DeepESDL](https://earthsystemdatalab.net/)** | Platform  | ESA EarthCODE | ESDC Vegetation Data |
+| **[Relative Oceanic Niño Index (RONI)](https://www.ncei.noaa.gov/access/monitoring/enso/sst#roni)** | Dataset | NOAA | Monthly ENSO index (2001–2021), correlated with vegetation anomalies to identify El Niño and La Niña responses. |
+| **[Earth System Data Cube (ESDC) v3.0.1](https://earthsystemdatalab.net/guide/data/pre-generated/ESDC/)** | Dataset | DeepESDL / ESDC | NDVI, NIRv and GPP (FLUXCOM) at 0.25° and 1°, monthly, 2001–2021. Used for the lag-correlation, phase-specific and regional analyses. |
+| **[DeepESDL](https://earthsystemdatalab.net/)** | Platform | ESA EarthCODE | Cloud-based Jupyter environment used to access the ESDC and run the analysis workflow. |
+| **[EO Dashboard](https://eodashboard.org)** | Platform / Web Tool | EO Dashboard Consortium (ESA, NASA, JAXA) | Base layers and the GPP map layer used in the interactive map tour. |
 
-#### Notebook
+### Notebook
 Access the notebook to reproduce the study workflow.
 <iframe width="100%" height="600" src="https://raw.githubusercontent.com/ESA-eodashboards/eodashboard-narratives/9f025e0e474ccf4ed81f1e962496b093bd0cb8b5/assets/thmimif/CH4VegetENSO-1795120778313.ipynb" frameborder="0"></iframe>
 
 #### References
 - Michael J. McPhaden et al. ,ENSO as an Integrating Concept in Earth Science.Science314,1740-1745(2006). DOI:10.1126/science.1132588
-- National Oceanic and Atmospheric Administration (NOAA), Cold & Warm Episodes by Season - Relative Oceanic Niño Index (RONI):
-Historical El Niño / La Niña episodes (1950–Present). https://cpc.ncep.noaa.gov/products/analysis_monitoring/enso/roni/
+- National Oceanic and Atmospheric Administration (NOAA). Cold & Warm Episodes by Season – Relative Oceanic Niño Index (RONI): Historical El Niño / La Niña episodes (1950–present). https://cpc.ncep.noaa.gov/products/analysis_monitoring/enso/roni/
 - National Oceanic and Atmospheric Administration (NOAA), Weather Impacts of ENSO. https://www.noaa.gov/jetstream/enso_impacts
 - DeepESDL, Earth System Data Cube (ESDC) v3.0.1. https://earthsystemdatalab.net/guide/data/pre-generated/ESDC/
 
-## Contributors
+### Contributors
 Theresa Mimi Freiß, Thomas Himmer, and Fabian Unterasinger.
