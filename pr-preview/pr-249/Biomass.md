@@ -8,7 +8,7 @@ official: false
 ---
 
 # Biomass mission for water dynamics under forest <!--{ as="img" mode="hero" src="https://www.esa.int/var/esa/storage/images/esa_multimedia/images/2023/02/biomass_satellite_over_forest/24725063-1-eng-GB/Biomass_satellite_over_forest_pillars.jpg" }-->
-#### <span style="color: orange; font-size: 0.9em;">Authors: Inga Lammers¹, Emilian Tietze² and Niels Dedring¹</span><br><span style="color: white; font-size: 0.8em; font-weight: normal;">¹Ruhr University Bochum ²TU Wien</span>
+#### <span style="color: white; font-size: 0.9em;">Authors: Inga Lammers¹, Emilian Tietze² and Niels Dedring¹</span><br><span style="color: white; font-size: 0.8em; font-weight: normal;">¹Ruhr University Bochum ²TU Wien</span>
 
 ##
 *This story is based on results from the Science Hub Challenges organised and hosted by ESA's ESRIN Science Hub in **November 2026**. It was developed by a team from **Ruhr University Bochum** and **TU Wien**.*
@@ -240,7 +240,7 @@ Overall, the results highlight the potential of Biomass P-band SAR for observing
 
 #### Notebook
 Access the notebook to reproduce the study workflow.
-<iframe width="100%" height="600" src="" frameborder="0"></iframe>
+<iframe width="100%" height="600" src="https://esa-eodashboards.github.io/eodashboard-notebooks/notebooks/science-hub-challenge-november-2026/sciencehubchallengenov2026-notebook-team-biomass/" frameborder="0"></iframe>
 
 #### References
 
