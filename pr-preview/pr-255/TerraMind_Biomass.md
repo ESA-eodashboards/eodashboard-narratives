@@ -8,7 +8,7 @@ official: false
 ---
 
 # Forest Canopy Height Beyond the BIOMASS Mission: Learning P-band Forest Structure from Sentinel Data with TerraMind <!--{ as="img" mode="hero" src="https://raw.githubusercontent.com/ESA-eodashboards/eodashboard-narratives/e783762834882fe57394e1f773f6f79d4b1a62e3/assets/tdedring/Title_600x400.png" }-->
-#### <span style="color: orange; font-size: 0.9em;">Authors: Torben Dedring¹</span><br><span style="color: white; font-size: 0.8em; font-weight: normal;">¹Ruhr-Universität Bochum</span>
+#### <span style="color: white; font-size: 0.9em;">Authors: Torben Dedring¹</span><br><span style="color: white; font-size: 0.8em; font-weight: normal;">¹Ruhr-Universität Bochum</span>
 
 ## 
 *This story is based on results from the Science Hub Challenges organised and hosted by ESA's ESRIN Science Hub in **November 2026**. It was developed by a team from **Ruhr-Universität Bochum**.*
