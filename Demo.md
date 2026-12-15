@@ -21,7 +21,7 @@ collections: collectionIdentifier1, collectionIdentifier2
   <img src="https://edurank.org/assets/img/uni-logos/aristotle-university-of-thessaloniki-logo.png" alt="Thessaloniki logo" height="80" style="margin: 0 15px;"/>
 </p>
 
-## Introduction
+### Introduction
 This challenge combine sentinel-5P TROPOMI data with social indicators, such as population density and age distribution, to derive a risk map over the region of Milano, highlighting the areas the population, and in particular fragile population, is more exposed to pollutants.
 
 The analysis focused on Nitrogen Dioxide, which is one of the compounds measured by sentinel-5P
@@ -237,5 +237,5 @@ The risk-priority maps show the value of combining satellite-derived NO<sub>2</s
 4. Serco Italia SPA (2019). *Air Quality Monitoring with Sentinel-5P* (version 1.1). ESA EO4Society. https://eo4society.esa.int/wp-content/uploads/2022/01/ATMO01_AirQuality_Monitoring.pdf
 5. Atmospheric Toolbox. *Use cases*. https://atmospherictoolbox.org/usecases/
 
-## Contributors
+### Contributors
 Afshin Moazzam, Haipeng Zhu, Sveva Zanetti, Zacharias Lagouros and Zoi Giakati
