@@ -22,7 +22,7 @@
     ],
     "title": "Urban Health and Megacities: the case of New Delhi",
     "subtitle": "Satellite perspective provide urban health indicators",
-    "image": "assets/previews/3409479660_54cc371386_b_ee554c3a-600f-4fbb-a43f-8d0dee2de2ca_preview.png",
+    "image": "assets/previews/3409479660_54cc371386_b_1080511d-28c7-47c8-9523-30ebe9c7f641_preview.png",
     "provider": "agency",
     "file": "https://ESA-eodashboards.github.io/eodashboard-narratives/pr-preview/pr-249/urban-health-final.md"
   },
@@ -47,7 +47,7 @@
     ],
     "title": "  Measuring Thickness of Sea Ice in the Polar Oceans",
     "subtitle": "Read more about monitoring Sea Ice Freeboard & Thickness from Satellite Altimetry.",
-    "image": "assets/previews/CryoSat_500b3e54-48c3-4133-b7c9-714127c5b68d_preview.png",
+    "image": "assets/previews/CryoSat_28db829d-bc0f-4547-96fc-9207b354d9e6_preview.png",
     "provider": "agency",
     "file": "https://ESA-eodashboards.github.io/eodashboard-narratives/pr-preview/pr-249/sea-ice-freeboard-thickness.md"
   },
@@ -69,7 +69,7 @@
     ],
     "title": " During COVID-19 related lockdowns, air travel decreased",
     "subtitle": "How EO and AI can illustrate COVID-19 impacts on air travel",
-    "image": "assets/previews/Esa_Nasa_jaxa_covid19_cover_V3_14df41db-3ac1-46c7-8349-9c8cbb967e32_preview.png",
+    "image": "assets/previews/Esa_Nasa_jaxa_covid19_cover_V3_108683ef-03e2-4ede-8191-97aebf4eb6a0_preview.png",
     "provider": "agency",
     "file": "https://ESA-eodashboards.github.io/eodashboard-narratives/pr-preview/pr-249/airports.md"
   },
@@ -89,7 +89,7 @@
     ],
     "title": "Extreme air pollution episodes in Northern India and Pakistan",
     "subtitle": "Authors: Selviga Sinnathamby<sup>1</sup>, Natacha Kaminski<sup>1</sup> & Elie Zoghbi<sup>1</sup>",
-    "image": "assets/previews/cover-pakistan_2d533d06-9282-4063-b552-87ed47604301_preview.png",
+    "image": "assets/previews/cover-pakistan_b7d5a7ec-f091-4976-9c71-408dfe9691be_preview.png",
     "provider": "community",
     "file": "https://ESA-eodashboards.github.io/eodashboard-narratives/pr-preview/pr-249/extreme_air_pollution_india_and_pakistan.md"
   },
@@ -110,7 +110,7 @@
     ],
     "title": "Urbanization monitoring from EO data",
     "subtitle": "Authors: Nguyen Manh HUNG¹, Dang Do Nam PHUONG¹, Tong Thi Huyen AI¹, Nguyen Huu CHUYEN²",
-    "image": "assets/previews/VTN-Cover2_d3b23fe1-9c8f-442b-bb0e-9cbade1661e7_preview.png",
+    "image": "assets/previews/VTN-Cover2_9cf39c56-8556-470a-a6da-6bd66d532384_preview.png",
     "provider": "community",
     "file": "https://ESA-eodashboards.github.io/eodashboard-narratives/pr-preview/pr-249/VTN-UrbanExpansion.md"
   },
@@ -129,7 +129,7 @@
     "offifial": false,
     "title": "Clustering Ocean Water Types Using Spectral EO Data",
     "subtitle": "Authors: Enrico Biscaro¹, William Luty², Katie Lowery³",
-    "image": "assets/previews/Ocean-Colour-CCI_.2e16d0ba.fill-600x314-c100.format-jpeg_8c231c7a-9660-4c9a-ad42-646186ee62ef_preview.png",
+    "image": "assets/previews/Ocean-Colour-CCI_.2e16d0ba.fill-600x314-c100.format-jpeg_deda6313-7f4e-4011-adc8-9dce811c4265_preview.png",
     "provider": "community",
     "file": "https://ESA-eodashboards.github.io/eodashboard-narratives/pr-preview/pr-249/science-hub-team-2-story.md"
   },
@@ -149,13 +149,27 @@
     ],
     "title": "Changing lakes due to human activity",
     "subtitle": "Read more about how human activities impact inland waters around the world",
-    "image": "assets/previews/Biwa_30173b84-080c-4427-93c1-40a03c755ed7_preview.png",
+    "image": "assets/previews/Biwa_757ffad1-38d0-44b6-884d-da691faf45c8_preview.png",
     "provider": "agency",
     "file": "https://ESA-eodashboards.github.io/eodashboard-narratives/pr-preview/pr-249/lakes-human-activity.md"
   },
   {
+    "cover-image": "https://www.esa.int/var/esa/storage/images/esa_multimedia/images/2023/02/biomass_satellite_over_forest/24725063-1-eng-GB/Biomass_satellite_over_forest_pillars.jpg",
+    "date": "2026-11-20",
+    "theme": [
+      "biomass"
+    ],
+    "tags": [
+      "biomass",
+      "p-band",
+      "sar",
+      "mangroves",
+      "sundarbans",
+      "sciencehub"
+    ],
+    "official": false,
     "title": "Biomass mission for water dynamics under forest",
-    "image": "assets/previews/Biomass_satellite_over_forest_pillars_cb5ec22e-f248-447a-b488-e5ac0994e0e6_preview.png",
+    "image": "assets/previews/Biomass_satellite_over_forest_pillars_5898c301-2949-4d16-9cd8-797ca3643f51_preview.png",
     "provider": "community",
     "file": "https://ESA-eodashboards.github.io/eodashboard-narratives/pr-preview/pr-249/Biomass.md"
   },
@@ -174,7 +188,7 @@
     ],
     "title": "Covid-19 Impact on the Automotive Industry",
     "subtitle": "The effect of lockdown on the automotive industry, observed from space",
-    "image": "assets/previews/hero_57914a78-fa2f-458a-b11c-7794b287d399_preview.png",
+    "image": "assets/previews/hero_739d3507-cc6a-46a4-a2cf-6886cf503353_preview.png",
     "provider": "agency",
     "file": "https://ESA-eodashboards.github.io/eodashboard-narratives/pr-preview/pr-249/covid-cars.md"
   },
@@ -192,7 +206,7 @@
       "N6_geoglam"
     ],
     "title": "El Niño 2023-2024: Impacts on food security",
-    "image": "assets/previews/Crop_yield_pillars_623708e8-0766-4bb2-acb7-53acec6cdb73_preview.png",
+    "image": "assets/previews/Crop_yield_pillars_f44f4c46-0d62-46dc-9813-bdc2a6fdc3c8_preview.png",
     "provider": "agency",
     "file": "https://ESA-eodashboards.github.io/eodashboard-narratives/pr-preview/pr-249/el_nino_part_3_food_security.md"
   },
@@ -223,7 +237,7 @@
     ],
     "title": " Collaboration on Glaciers and Ice Sheets Research",
     "subtitle": "Researchers and scientists across the globe are paying daily attention to ice formations in Antarctica and Greenland",
-    "image": "assets/previews/Iceberg_in_Antarctica_1714c5cb-276b-4259-b994-04a05793004d_preview.png",
+    "image": "assets/previews/Iceberg_in_Antarctica_0eca7bd4-bd17-45ef-8c49-52c5f8ebcb60_preview.png",
     "provider": "agency",
     "file": "https://ESA-eodashboards.github.io/eodashboard-narratives/pr-preview/pr-249/thwaites-intro.md"
   },
@@ -243,7 +257,7 @@
     ],
     "title": " El Niño 2023–2024 (Part 4): Floods and Cyclone impacts in East Africa",
     "subtitle": "Read more about the observations of the severe impacts of El Niño in East Africa landscape",
-    "image": "assets/previews/Flooding_in_Tamale_Northern_Ghana_113225c8-ea52-42af-a5c4-030a008163c2_preview.png",
+    "image": "assets/previews/Flooding_in_Tamale_Northern_Ghana_3caee817-f7d8-4cf7-83be-a306067ac3ac_preview.png",
     "provider": "agency",
     "file": "https://ESA-eodashboards.github.io/eodashboard-narratives/pr-preview/pr-249/ElNinoPart4.md"
   },
@@ -263,7 +277,7 @@
     ],
     "title": " Travel restrictions interrupted Global Supply chains dependent on cargo shipping",
     "subtitle": "Covid-19 Impacts on global shipping, observed from satellites",
-    "image": "assets/previews/12-ship-traffic_bde5b941-edb0-4536-88d8-f80f1f93b7a0_preview.png",
+    "image": "assets/previews/12-ship-traffic_8d23c3dd-e301-4501-8738-0d9bb0b23a84_preview.png",
     "provider": "agency",
     "file": "https://ESA-eodashboards.github.io/eodashboard-narratives/pr-preview/pr-249/shipping.md"
   },
@@ -282,7 +296,7 @@
     "official": false,
     "title": "Glacier monitoring under global warming trends through remote sensing – An example from The Third Pole",
     "subtitle": "Authors: Sheharyar Ahmad¹, Federico Scoto¹, Ginevra Chelli¹, Arslaan Akhtar¹",
-    "image": "assets/previews/Tajikistan_wikivoyage_banner_3e8862a3-a01d-4321-a1f4-2f8ef3e89e7d_preview.png",
+    "image": "assets/previews/Tajikistan_wikivoyage_banner_26a64c67-e998-4fa7-be7f-23665681ad07_preview.png",
     "provider": "community",
     "file": "https://ESA-eodashboards.github.io/eodashboard-narratives/pr-preview/pr-249/science-hub-team-5-story.md"
   },
@@ -307,7 +321,7 @@
     ],
     "title": " Recent melting and darkening of the Greenland Ice Sheet",
     "subtitle": "JAXA's JASMES Greenland Monitor provides observations of Greenland Ice Sheet",
-    "image": "assets/previews/jaxa-greenland-cover_bd269b8b-75ee-45c7-b8c2-70aa6beda912_preview.png",
+    "image": "assets/previews/jaxa-greenland-cover_20d93f33-d44d-4648-ae60-3fa1425f8668_preview.png",
     "provider": "agency",
     "file": "https://ESA-eodashboards.github.io/eodashboard-narratives/pr-preview/pr-249/jaxa-greenland-melting-and-darkening.md"
   },
@@ -328,7 +342,7 @@
     ],
     "title": "Mangroves for Coastal Erosion Control: Harnessing Satellite Imagery for Effective Monitoring",
     "subtitle": "Authors: Garda Kalari Yustisiansyah<sup>1</sup>, Buchari<sup>2</sup>, Alit Aji<sup>3</sup>,Pratondi Ario Seno Sudiro<sup>4</sup>, Novie Indriasari<sup>5</sup>, Dede Dirgahayu<sup>5</sup>",
-    "image": "assets/previews/08._Preferred_Cover_Photo_02bcf9d0-9afc-4f33-b45f-d956e696d20c_preview.png",
+    "image": "assets/previews/08._Preferred_Cover_Photo_573c71c0-fb90-4812-88f2-d9b6c93f0380_preview.png",
     "provider": "community",
     "file": "https://ESA-eodashboards.github.io/eodashboard-narratives/pr-preview/pr-249/IND-MangroveMonitoring.md"
   },
@@ -352,7 +366,7 @@
     ],
     "title": "Forests on the Brink: Satellite Imagery unveiling Loss and Shifting Forest Landscapes",
     "subtitle": "Forest Loss and Degradation worldwide",
-    "image": "assets/previews/hero_356d1cb4-c29b-4a8a-903d-462a11b2e380_preview.png",
+    "image": "assets/previews/hero_53efe3a2-aa7a-4d07-9434-73f6320fed5f_preview.png",
     "provider": "agency",
     "file": "https://ESA-eodashboards.github.io/eodashboard-narratives/pr-preview/pr-249/forest_loss_and_degradation.md"
   },
@@ -373,7 +387,7 @@
     ],
     "title": "El Niño 2023-2024 (Part 2): Rising Global Sea Surface Temperatures",
     "subtitle": "Read more about record-breaking sea surface temperatures",
-    "image": "assets/previews/Crop_yield_pillars_8948bfc1-8fa0-42d8-9bf6-d09aa0e46157_preview.png",
+    "image": "assets/previews/Crop_yield_pillars_d8465310-cfc0-4073-80a6-f1246c2e2ef1_preview.png",
     "provider": "agency",
     "file": "https://ESA-eodashboards.github.io/eodashboard-narratives/pr-preview/pr-249/rising_global_sea_surface_temperatures.md"
   },
@@ -398,7 +412,7 @@
     ],
     "title": "Farmlands North of Cairo absorb so much atmospheric CO2 it can be measured from space",
     "subtitle": "Satellite observations of solar-induced fluorescence shed light on plant photosynthetic activity",
-    "image": "assets/previews/3-agriculture-crops_085e2002-78e9-46e8-8a4b-cf7bfcbef54a_preview.png",
+    "image": "assets/previews/3-agriculture-crops_df5741e3-2818-4bf8-af05-3123581cc321_preview.png",
     "provider": "agency",
     "file": "https://ESA-eodashboards.github.io/eodashboard-narratives/pr-preview/pr-249/cairo-farmlands.md"
   },
@@ -420,7 +434,7 @@
     ],
     "title": "  Algal blooms in lake waters",
     "subtitle": "Read more about observing the increases in algal blooms with ESA, NASA and JAXA satellites",
-    "image": "assets/previews/Cambodian_rivers_833dbe5d-e14b-4d4f-91d5-4c0183f0ca28_preview.png",
+    "image": "assets/previews/Cambodian_rivers_ef92f75c-8a72-4aae-91cc-1c0f64ca3429_preview.png",
     "provider": "agency",
     "file": "https://ESA-eodashboards.github.io/eodashboard-narratives/pr-preview/pr-249/lakes-algae.md"
   },
@@ -444,7 +458,7 @@
     ],
     "title": "  The sea ice extent has been rapidly decreasing in recent years as global temperatures have risen",
     "subtitle": "Monitoring Sea Ice Extent and Concentration from Passive Microwave",
-    "image": "assets/previews/SeaIce_f718803d-cdbc-4125-876b-5b8aeaeda69a_preview.png",
+    "image": "assets/previews/SeaIce_2a6de1dd-b47f-4f0e-9f52-78a8120d4418_preview.png",
     "provider": "agency",
     "file": "https://ESA-eodashboards.github.io/eodashboard-narratives/pr-preview/pr-249/sea-ice-extent.md"
   },
@@ -465,7 +479,7 @@
     ],
     "title": "Satellites are providing insights into agricultural production, crop conditions, and food supply",
     "subtitle": "Satellite data applications for environmental impacts on world cereal supply and demand (2022)",
-    "image": "assets/previews/12-ship-traffic_3bc08927-3f43-481f-8b1c-0caa674ef83e_preview.png",
+    "image": "assets/previews/12-ship-traffic_257b3b10-2a62-4da2-a1d6-f364fc5139a6_preview.png",
     "provider": "agency",
     "file": "https://ESA-eodashboards.github.io/eodashboard-narratives/pr-preview/pr-249/world_crop_supply_and_demand.md"
   },
@@ -485,7 +499,7 @@
       "S5P-L3GRD-AAI-DAY"
     ],
     "title": "Tracking aerosol plumes from Hunga eruption of 2022",
-    "image": "assets/previews/cover-hunga_b889872b-74af-43e6-a0e1-d9271597f4dd_preview.png",
+    "image": "assets/previews/cover-hunga_fc0ce351-7f7d-49cd-93fd-b5e4895a548f_preview.png",
     "provider": "community",
     "file": "https://ESA-eodashboards.github.io/eodashboard-narratives/pr-preview/pr-249/hunga_tonga_aerosol_plumes.md"
   },
@@ -509,7 +523,7 @@
     ],
     "title": " Australian bushfires in 2019-2020 emitted 700 million metric tons of CO2 into the atmosphere",
     "subtitle": "How Air Pollution affects Climate Change",
-    "image": "assets/previews/8-wildfires_de251174-1659-4e54-b4d0-a01623f77c9e_preview.png",
+    "image": "assets/previews/8-wildfires_c1d6a478-cbf8-47a4-9cba-e4631985b2d8_preview.png",
     "provider": "agency",
     "file": "https://ESA-eodashboards.github.io/eodashboard-narratives/pr-preview/pr-249/australian-bushfires.md"
   },
@@ -530,7 +544,7 @@
     "official": false,
     "title": "Wet snow mapping with multimodal foundation models - can we drop the reference?",
     "subtitle": "Authors: Leam Howe¹, Sean Ó Héir¹, Miguel Espinosa Minano¹",
-    "image": "assets/previews/Svalbard_pillars_e0d0df0b-6225-4883-a94c-cd58020d63ed_preview.png",
+    "image": "assets/previews/Svalbard_pillars_d2e18d9c-1683-42d1-95ed-b0978cfec78f_preview.png",
     "provider": "community",
     "file": "https://ESA-eodashboards.github.io/eodashboard-narratives/pr-preview/pr-249/science-hub-team-4-story.md"
   },
@@ -550,7 +564,7 @@
     ],
     "title": " One of the most important processes in nature is primary productivity",
     "subtitle": "Read more about how satellite sensors take the pulse of our marine ecosystems",
-    "image": "assets/previews/4-ocean-carbon_dc7be225-bc86-4244-9f16-92dd67c11fd5_preview.png",
+    "image": "assets/previews/4-ocean-carbon_186c4101-ab8a-42a7-844f-b9176465ed10_preview.png",
     "provider": "agency",
     "file": "https://ESA-eodashboards.github.io/eodashboard-narratives/pr-preview/pr-249/primary-productivity.md"
   },
@@ -570,7 +584,7 @@
     ],
     "title": "Antarctic Ice lows",
     "subtitle": "Unprecedented Antarctic Sea Ice Decline in 2023: Record Lows and Historic Anomalies",
-    "image": "assets/previews/theme-image_91138d3d-9ecd-4cf9-a809-4711e7bc4d61_preview.png",
+    "image": "assets/previews/theme-image_75e81ec6-4d8c-4f71-9a54-bf4fa7f8d19d_preview.png",
     "provider": "agency",
     "file": "https://ESA-eodashboards.github.io/eodashboard-narratives/pr-preview/pr-249/antarctic_sea_ice_lows.md"
   },
@@ -597,7 +611,7 @@
     ],
     "title": " Troubled Waters: Unraveling the Impacts of Climate Change on Inland Waters",
     "subtitle": "Read more about how Air Pollution affects Climate Change",
-    "image": "assets/previews/lakes_cover_099dd883-9c35-4a54-a90e-2743dc8e54fe_preview.png",
+    "image": "assets/previews/lakes_cover_c0bd94d2-ff03-48c0-8bf3-2e997f0afd51_preview.png",
     "provider": "agency",
     "file": "https://ESA-eodashboards.github.io/eodashboard-narratives/pr-preview/pr-249/lakes-intro.md"
   },
@@ -620,7 +634,7 @@
     ],
     "title": "Through Cloud and Canopy: Tracking Forest Clearing in Mindanao with L-band Radar",
     "subtitle": "Authors: Romer Kristi D. Aranas<sup>1</sup>; Pocholo Miguel De Lara<sup>2</sup>; Mariel Juanillo<sup>1</sup>; Karina Amit<sup>3</sup>",
-    "image": "assets/previews/Phil_cover_alos2_hv_composite_f3386826-469e-4555-975a-8eca4751dea2_preview.png",
+    "image": "assets/previews/Phil_cover_alos2_hv_composite_b4662975-5bd5-4709-979d-6a9f554a75d1_preview.png",
     "provider": "community",
     "file": "https://ESA-eodashboards.github.io/eodashboard-narratives/pr-preview/pr-249/Phil-ForestMonitoringLband.md"
   },
@@ -643,7 +657,7 @@
     ],
     "title": "   Understanding climate change effects on water temperature and ocean currents is vital to managing these resources",
     "subtitle": "Read more about Satellite Sensors Tracking Ocean Color Changes to Predict Phytoplankton Health",
-    "image": "assets/previews/1-EO_PIX_Ocean_COVER_Photo_c3c0e8ae-1bdd-4364-97bb-17b5e9a2deec_preview.png",
+    "image": "assets/previews/1-EO_PIX_Ocean_COVER_Photo_a7295e24-8c96-4a94-a6bb-347510669664_preview.png",
     "provider": "agency",
     "file": "https://ESA-eodashboards.github.io/eodashboard-narratives/pr-preview/pr-249/ocean-colours.md"
   },
@@ -667,7 +681,7 @@
     ],
     "title": "NASA, ESA and JAXA, Working Together to Monitor our Atmosphere",
     "subtitle": "Traffic, wildfires, and power plants all emit air pollutants and greenhouse gases as a product of combustion",
-    "image": "assets/previews/1-Atmosphere_Overview_Picture_87499a1e-c096-41a9-8573-6be5983db56e_preview.png",
+    "image": "assets/previews/1-Atmosphere_Overview_Picture_bed7f72d-ead7-4878-af17-b90344b8de0c_preview.png",
     "provider": "agency",
     "file": "https://ESA-eodashboards.github.io/eodashboard-narratives/pr-preview/pr-249/atmosphere-combustion-intro.md"
   },
@@ -689,7 +703,7 @@
     ],
     "title": "During COVID-19 lockdowns night lights in central business districts decreased",
     "subtitle": "Read more about how researchers are using night lights to track variations in energy use, migration, and transportation",
-    "image": "assets/previews/13-nightlights_8d7cec01-151f-4735-9ffd-a637d1c8c660_preview.png",
+    "image": "assets/previews/13-nightlights_f00f765b-1759-427c-8ba5-8d72eb024f7f_preview.png",
     "provider": "agency",
     "file": "https://ESA-eodashboards.github.io/eodashboard-narratives/pr-preview/pr-249/nightlights.md"
   },
@@ -714,13 +728,13 @@
     ],
     "title": "  Satellite images reveal a view of the ocean that is as rich and complex as that of land",
     "subtitle": "Read more about following the activity of plants in the ocean from space",
-    "image": "assets/previews/1-EO_PIX_Ocean_COVER_Photo_ce8c3f94-1970-43ac-bff4-ac8f67a7e343_preview.png",
+    "image": "assets/previews/1-EO_PIX_Ocean_COVER_Photo_1c4c0fa6-4ed1-4bb3-bbaa-b967de35b350_preview.png",
     "provider": "agency",
     "file": "https://ESA-eodashboards.github.io/eodashboard-narratives/pr-preview/pr-249/ocean_plants.md"
   },
   {
     "title": "Biomass mission for water dynamics under forest",
-    "image": "assets/previews/png_248c6630-4442-4380-ac30-2f14d94578da_preview.png",
+    "image": "assets/previews/png_7cb02474-ff7d-4d30-8704-b33ee2630e7c_preview.png",
     "provider": "community",
     "file": "https://ESA-eodashboards.github.io/eodashboard-narratives/pr-preview/pr-249/biomassnoai.md"
   },
@@ -742,7 +756,7 @@
     ],
     "title": "    Air pollution in India, China and the U.S. have changed significantly over the past two decades",
     "subtitle": "How NASA scientists are measuring nitrogen dioxide (NO2) and sulfur dioxide (SO2) from space",
-    "image": "assets/previews/7-greenhouse-gases-from-combustion_9114bf84-107b-4cae-b66a-a7b5ba86bba1_preview.png",
+    "image": "assets/previews/7-greenhouse-gases-from-combustion_e7ce7b99-9604-4b5b-89c8-52ec27013ad5_preview.png",
     "provider": "agency",
     "file": "https://ESA-eodashboards.github.io/eodashboard-narratives/pr-preview/pr-249/air-pollution-us-india-china.md"
   },
@@ -764,7 +778,7 @@
     ],
     "title": "Covid-19 Impacts on Greenhouse Gases",
     "subtitle": "Effect of lockdown on Carbon Dioxide",
-    "image": "assets/previews/hero_14b09e6f-d841-4d5e-af42-e5a640b3ce5e_preview.png",
+    "image": "assets/previews/hero_d67398fe-aa97-48cf-ac2f-e90677ebc51b_preview.png",
     "provider": "agency",
     "file": "https://ESA-eodashboards.github.io/eodashboard-narratives/pr-preview/pr-249/covid-co2.md"
   },
@@ -787,7 +801,7 @@
     ],
     "title": "   Pine Island Glacier and Thwaites Glacier",
     "subtitle": "Two of the main pathways for ice from the West Antarctic Ice Sheet entering the Amundsen Sea",
-    "image": "assets/previews/NASA-thwaites-cover_be9c8187-c2e3-4cd9-a475-b52eb56026d5_preview.png",
+    "image": "assets/previews/NASA-thwaites-cover_e5c9a84a-7ddb-4af3-b33c-ef3e82573a8f_preview.png",
     "provider": "agency",
     "file": "https://ESA-eodashboards.github.io/eodashboard-narratives/pr-preview/pr-249/nasa-thwaites.md"
   },
@@ -810,7 +824,7 @@
       "CV_Covid_19_cases"
     ],
     "title": "Observing Nighlights from Space",
-    "image": "assets/previews/nightlights_hero_4bc373b9-e77f-4e76-9a44-fbbfaa1bfc49_preview.png",
+    "image": "assets/previews/nightlights_hero_52683a2c-ccf6-4f22-b16c-3629bfb1292e_preview.png",
     "provider": "agency",
     "file": "https://ESA-eodashboards.github.io/eodashboard-narratives/pr-preview/pr-249/nightlights_from_space.md"
   },
@@ -830,7 +844,7 @@
     ],
     "title": "El Niño 2023-2024 (Part 1): Record-breaking temperatures",
     "subtitle": "Read more about observing land surface temperature from space",
-    "image": "assets/previews/cover-ai-1_3883f50c-1b27-4c9d-b15d-16db6a59c0d4_preview.png",
+    "image": "assets/previews/cover-ai-1_52b297bf-bde7-4a50-b98e-425f5b950d76_preview.png",
     "provider": "agency",
     "file": "https://ESA-eodashboards.github.io/eodashboard-narratives/pr-preview/pr-249/record_breaking_temperatures.md"
   },
@@ -854,7 +868,7 @@
     ],
     "title": " The Arctic region shows changes most characteristic of global warming",
     "subtitle": "Read more about the international collaboration for understanding changes in Arctic Sea Ice",
-    "image": "assets/previews/1-sea-ice_e5c98a83-3054-4da9-8ebb-fa602993f285_preview.png",
+    "image": "assets/previews/1-sea-ice_9a659a8d-70f2-42bc-a816-e2ad423420bd_preview.png",
     "provider": "agency",
     "file": "https://ESA-eodashboards.github.io/eodashboard-narratives/pr-preview/pr-249/changes-in-arctic-sea-ice.md"
   },
@@ -875,7 +889,7 @@
     ],
     "title": "Covid-19 Impacts on Air Quality",
     "subtitle": "Effect of lockdown on Nitrogen Dioxide",
-    "image": "assets/previews/hero_3cf4d448-818b-46c4-bad0-309739042c35_preview.png",
+    "image": "assets/previews/hero_416a8652-dfde-4498-8279-4d08622d71e7_preview.png",
     "provider": "agency",
     "file": "https://ESA-eodashboards.github.io/eodashboard-narratives/pr-preview/pr-249/covid-no2.md"
   },
@@ -894,7 +908,7 @@
     "official": false,
     "title": "Exploring our atmosphere with EarthCARE",
     "subtitle": "Authors: Paula Romero Jure¹ and Giacomo Roversi²³",
-    "image": "assets/previews/EarthCARE_for_a_better_understanding_of_Earth_s_radiation_balance_pillars_cf287367-b7d0-43e3-a9b8-ee61eab447e9_preview.png",
+    "image": "assets/previews/EarthCARE_for_a_better_understanding_of_Earth_s_radiation_balance_pillars_ca3e30d1-f589-416d-956e-961a06578669_preview.png",
     "provider": "community",
     "file": "https://ESA-eodashboards.github.io/eodashboard-narratives/pr-preview/pr-249/science-hub-team-1-story.md"
   },
@@ -920,7 +934,7 @@
     ],
     "title": "Rapid Retreat of the Thwaites Glacier",
     "subtitle": "The observations of the glacier are crucial for understanding and adapting to the impacts of global sea level rise",
-    "image": "assets/previews/Thwaites_and_Pine_Island_Glaciers_in_West_Antarctica_37c9342c-01fa-4bf6-abee-d8aa91e40e09_preview.png",
+    "image": "assets/previews/Thwaites_and_Pine_Island_Glaciers_in_West_Antarctica_348577dd-88c1-4069-b94a-e851cd9eb28a_preview.png",
     "provider": "agency",
     "file": "https://ESA-eodashboards.github.io/eodashboard-narratives/pr-preview/pr-249/esa-thwaites.md"
   },
@@ -943,7 +957,7 @@
     ],
     "title": " Changes in temperature, precipitation patterns and extremes impacting surface water hydrology",
     "subtitle": "Read more about monitoring these impacts with Earth Observations",
-    "image": "assets/previews/Alakol_Lake_aaf688a5-a02a-4fc6-9c18-72b2d916f6f7_preview.png",
+    "image": "assets/previews/Alakol_Lake_fd2599c0-8236-43fa-8dda-a892c751f49e_preview.png",
     "provider": "agency",
     "file": "https://ESA-eodashboards.github.io/eodashboard-narratives/pr-preview/pr-249/lakes-climate.md"
   },
@@ -963,7 +977,7 @@
     ],
     "title": "Covid-19 Impacts on Rice Planting",
     "subtitle": "Early Rice Planting in Sacramento (California)",
-    "image": "assets/previews/hero_24e5a0d9-8088-4853-8bca-db9eba8a0a94_preview.png",
+    "image": "assets/previews/hero_728a1da8-86c1-40f0-af94-6eb76013d83d_preview.png",
     "provider": "agency",
     "file": "https://ESA-eodashboards.github.io/eodashboard-narratives/pr-preview/pr-249/early_rice_planting.md"
   },
@@ -993,7 +1007,7 @@
     ],
     "title": "  A view from space monitors land cover and tree to track aboveground biomass and carbon content",
     "subtitle": "Read more about taking stock of global biomass maps",
-    "image": "assets/previews/Biomass_39940bf8-7a3e-4154-8482-9fe323ffe4e3_preview.png",
+    "image": "assets/previews/Biomass_9b303747-d4fe-4475-a6aa-adaa5fd41ecc_preview.png",
     "provider": "agency",
     "file": "https://ESA-eodashboards.github.io/eodashboard-narratives/pr-preview/pr-249/biomass-harmonization-activity.md"
   },
@@ -1015,7 +1029,7 @@
     ],
     "title": " Global warming and environmental pollution have led to a rise in the number and severity of HAB outbreaks",
     "subtitle": "Read more about how satellites track phytoplankton’s algal blooms and its impact on tourism and fisheries",
-    "image": "assets/previews/A2019267212500.CalifornaiCoastalBloom_f3fb8d2c-ec74-4826-85f4-3fbdc6053881_preview.png",
+    "image": "assets/previews/A2019267212500.CalifornaiCoastalBloom_26b5e282-0d60-4355-9c61-14f6e86f9d95_preview.png",
     "provider": "agency",
     "file": "https://ESA-eodashboards.github.io/eodashboard-narratives/pr-preview/pr-249/algal-blooms.md"
   },
@@ -1035,7 +1049,7 @@
     ],
     "title": "Evaluating time series interpolation techniques for vegetation monitoring using remote sensing data",
     "subtitle": "Authors: Denise Hick¹, Frances O'Leary¹ and Mae Evans¹",
-    "image": "assets/previews/_92329176_c0157414-lowland_rainforest_danum_valley_sabah-spl.jpg_792ab93e-b72b-4ba8-a140-e5faa8779f98_preview.png",
+    "image": "assets/previews/_92329176_c0157414-lowland_rainforest_danum_valley_sabah-spl.jpg_508b828f-d5e3-49aa-9bf0-0e3e77864d08_preview.png",
     "provider": "community",
     "file": "https://ESA-eodashboards.github.io/eodashboard-narratives/pr-preview/pr-249/scienceHub_timeSeries_vegetation.md"
   },
@@ -1056,7 +1070,7 @@
     ],
     "title": "Satellites, Fields, and the Future of Rice Yield Estimation",
     "subtitle": "Authors: Jatuporn Nontasiri<sup>1</sup>, Natnaphat Subtaweepollert<sup>1</sup>, Matawee Srisawat<sup>2</sup>, Nathaphat Kingkaew<sup>3</sup>, Suppanut Makrak<sup>3</sup>, Premwadee Traitangwong<sup>4</sup>",
-    "image": "assets/previews/4900669_51068847-e80e-44d6-840e-73b8381870f5_preview.png",
+    "image": "assets/previews/4900669_80bc144d-4c46-4609-a562-fdb53b0d3df5_preview.png",
     "provider": "community",
     "file": "https://ESA-eodashboards.github.io/eodashboard-narratives/pr-preview/pr-249/Thai-RiceYeildModeling.md"
   }
