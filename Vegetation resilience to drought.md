@@ -263,5 +263,5 @@ Fig. 5: https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcT4qCYNzBS7urOo1ZDv
 
 All other Figures from authors.
 
-## Contributors
+### Contributors
 Maximilian Losbichler, Carina Villegas-Lituma (Vienna University of Technology) and Hannah Kemper (Ruhr University Bochum)
