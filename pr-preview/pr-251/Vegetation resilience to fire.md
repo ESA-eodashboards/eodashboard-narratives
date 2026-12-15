@@ -1,22 +1,22 @@
 ---
-cover-image: https://placehold.co/600x400/png
-date: 2025-01-01
-theme: theme_name
-tags: some,tags
+cover-image: https://raw.githubusercontent.com/ESA-eodashboards/eodashboard-narratives/bf7e491309956416a9acd671ce33ffefabf1de8d/assets/JSiethoff/totalburnarea-1795099121980.png
+date: 2026-11-20
+theme: biomass
+tags: Wildfire, Vegetation, Resilience, NDVI, Europe, ScienceHub
 official: false
 
 ---
 
 # Raging Fires and Back to Baseline? Tracking vegetation resilience from space <!--{ as="img" mode="hero" src="https://climate.esa.int/media/images/Fire-CCI-banner_1920.min-1280x200.format-jpeg.jpg" }-->
-## Authors: <img src="https://media.licdn.com/dms/image/v2/D5603AQFXeYHSklrkgg/profile-displayphoto-shrink_400_400/profile-displayphoto-shrink_400_400/0/1702715854161?e=1796256000&v=beta&t=MjEEqQmy-rfCDJr3s6Dobuhz5UQlQdq6mJU9iz--EcI" alt="Jakob Everke" width="48" height="48" style="border-radius:50%;object-fit:cover;vertical-align:middle;margin:0 6px 0 12px;"/>Jakob Everke ¹ <a href="https://www.linkedin.com/in/jakob-everke-7671432a5/?locale=en-US" target="_blank" rel="noopener" style="margin-left:4px;"><img src="https://upload.wikimedia.org/wikipedia/commons/c/ca/LinkedIn_logo_initials.png" alt="LinkedIn" width="18" height="18" style="vertical-align:middle;"/></a>, <img src="https://media.licdn.com/dms/image/v2/C5603AQHxqA4EF8NRxA/profile-displayphoto-shrink_400_400/profile-displayphoto-shrink_400_400/0/1654228641493?e=1796256000&v=beta&t=_OPEjCvG9NiITbC16eXDTQrEhyajlT2SH7VmfR5w9gs" alt="Kyzer Gerez" width="48" height="48" style="border-radius:50%;object-fit:cover;vertical-align:middle;margin:0 6px 0 12px;"/>Kyzer Gerez ¹ <a href="https://www.linkedin.com/in/kyzer-gerez/" target="_blank" rel="noopener" style="margin-left:4px;"><img src="https://upload.wikimedia.org/wikipedia/commons/c/ca/LinkedIn_logo_initials.png" alt="LinkedIn" width="18" height="18" style="vertical-align:middle;"/></a>, <img src="https://media.licdn.com/dms/image/v2/D4E03AQGWybSn5yfMdA/profile-displayphoto-shrink_400_400/B4EZSI5GbUHgAo-/0/1737463457921?e=1796256000&v=beta&t=LClhiuKJF2DqCQ3bNUsxUyFOPS-ZIDrBrqFfZEJPcgc" alt="Jonas Siethoff" width="48" height="48" style="border-radius:50%;object-fit:cover;vertical-align:middle;margin:0 6px 0 12px;"/>Jonas Siethoff ² <a href="https://www.linkedin.com/in/jonas-siethoff/" target="_blank" rel="noopener" style="margin-left:4px;"><img src="https://upload.wikimedia.org/wikipedia/commons/c/ca/LinkedIn_logo_initials.png" alt="LinkedIn" width="18" height="18" style="vertical-align:middle;"/></a><!--{ style="font-size:1.5rem;opacity:0.7;margin-top:1rem;" }-->
-> ¹ TU Wien ² Ruhr University Bochum
+#### <span style="color: orange; font-size: 0.9em;">Authors: Jakob Everke¹, Kyzer Gerez¹ and Jonas Siethoff²</span><br><span style="color: white; font-size: 0.8em; font-weight: normal;">¹TU Wien ²Ruhr University Bochum</span>
 
+## 
 *This story is based on results from the Science Hub Challenges organised and hosted by ESA's ESRIN Science Hub in **November 2026**. It was developed by a team from **TU Wien** and **Ruhr University Bochum**.*
 
 ##  <!--{ nav="false"}-->
-<p align="center">
-  <img src="https://upload.wikimedia.org/wikipedia/commons/thumb/a/a1/TU_Wien-Logo.svg/960px-TU_Wien-Logo.svg.png" alt="TU Wien" height="80" style="margin: 0 15px;"/>
-  <img src="https://raw.githubusercontent.com/ESA-eodashboards/eodashboard-narratives/cb063564046a2aa8df8d315372a12bc6a7fedad9/assets/JSiethoff/Ruhr-Universitaet-BochumLogoBlauscreenrgb-1795096537261.png" alt="Ruhr University Bochum" height="80" style="margin: 0 15px;"/>
+<p align="center" style="margin: 40px 0;">
+  <img src="https://upload.wikimedia.org/wikipedia/commons/thumb/a/a1/TU_Wien-Logo.svg/960px-TU_Wien-Logo.svg.png" alt="TU Wien" height="80" style="margin: 0 60px;"/>
+  <img src="https://raw.githubusercontent.com/ESA-eodashboards/eodashboard-narratives/cb063564046a2aa8df8d315372a12bc6a7fedad9/assets/JSiethoff/Ruhr-Universitaet-BochumLogoBlauscreenrgb-1795096537261.png" alt="Ruhr University Bochum" height="80" style="margin: 0 60px;"/>
 </p>
 
 
@@ -63,6 +63,66 @@ June 2021. **Green** means dense, active vegetation; **red** means sparse or dor
 #### Europe in winter
 Six months later, December 2021. Much of Europe has turned red: vegetation follows the **seasons**. To find the fire signal, we first remove this seasonal cycle from every time series.
 
+
+## Data and Methods
+
+#### Datasets
+Burned areas come from the **ESA CCI Fire** gridded burned-area product. Vegetation dynamics were analysed with **three vegetation indicators** from the **Earth System Data Cube (ESDC) v3.0.1**, provided through DeepESDL. Both datasets share the same **0.25° grid (about 25 km)**, so every burned grid cell can be matched directly to its vegetation time series.
+
+| **Dataset** | **What it measures** | **Source** | **Resolution** | **Period used** | **Used for** |
+| --- | --- | --- | --- | --- | --- |
+| **ESA CCI Fire Burned Area** (gridded, v5.1) | Burned area per grid cell, also split by vegetation class | MODIS Terra | 0.25°, monthly | 2003–2022 | Burned cells, fire year, fire severity and dominant vegetation type |
+| **NDVI** | Vegetation greenness and photosynthetic activity | MODIS Terra/Aqua (MCD43C4, C6.1) | 0.25°, 8 days | 2000–2021 | Vegetation indicator: baseline, fire impact, recovery |
+| **kNDVI** | Non-linear NDVI, less prone to saturation in dense vegetation | MODIS Terra/Aqua (MCD43C4, C6.1) | 0.25°, 8 days | 2000–2021 | Vegetation indicator: baseline, fire impact, recovery |
+| **NIRv** | Near-infrared reflectance of vegetation, linked to canopy structure and productivity | MODIS Terra/Aqua (MCD43C4, C6.1) | 0.25°, 8 days | 2000–2021 | Vegetation indicator: baseline, fire impact, recovery |
+
+The vegetation types come directly from the Fire CCI product, which reports for each cell how much of the burned area fell into each land-cover class. Each burned cell is assigned the class with the **largest burned area**.
+
+#### Methodology workflow
+<div style="display:flex;flex-wrap:wrap;align-items:stretch;justify-content:center;gap:6px;margin:1.5rem 0;font-family:inherit;">
+  <div style="flex:1 1 130px;max-width:170px;background:#fdecea;border-top:5px solid #c0392b;border-radius:10px;padding:12px;color:#222;text-align:center;">
+    <div style="font-size:1.8rem;">🔥</div>
+    <div style="font-weight:700;margin:4px 0;">1. Burned cells</div>
+    <div style="font-size:0.85rem;">ESA CCI Fire<br/>+ quality filters</div>
+  </div>
+  <div style="align-self:center;font-size:1.6rem;color:#888;">➜</div>
+  <div style="flex:1 1 130px;max-width:170px;background:#fdf0e3;border-top:5px solid #e67e22;border-radius:10px;padding:12px;color:#222;text-align:center;">
+    <div style="font-size:1.8rem;">📈</div>
+    <div style="font-weight:700;margin:4px 0;">2. Vegetation indices</div>
+    <div style="font-size:0.85rem;">3 ESDC indicators<br/>STL → trend</div>
+  </div>
+  <div style="align-self:center;font-size:1.6rem;color:#888;">➜</div>
+  <div style="flex:1 1 130px;max-width:170px;background:#fdf7dc;border-top:5px solid #d4a017;border-radius:10px;padding:12px;color:#222;text-align:center;">
+    <div style="font-size:1.8rem;">📏</div>
+    <div style="font-weight:700;margin:4px 0;">3. Pre-fire baseline</div>
+    <div style="font-size:0.85rem;">mean ± SD<br/>3 years before fire</div>
+  </div>
+  <div style="align-self:center;font-size:1.6rem;color:#888;">➜</div>
+  <div style="flex:1 1 130px;max-width:170px;background:#eef6e2;border-top:5px solid #8bb93a;border-radius:10px;padding:12px;color:#222;text-align:center;">
+    <div style="font-size:1.8rem;">⚡</div>
+    <div style="font-weight:700;margin:4px 0;">4. Fire impact</div>
+    <div style="font-size:0.85rem;">drop below<br/>mean − 2 SD?</div>
+  </div>
+  <div style="align-self:center;font-size:1.6rem;color:#888;">➜</div>
+  <div style="flex:1 1 130px;max-width:170px;background:#e3f3e6;border-top:5px solid #27ae60;border-radius:10px;padding:12px;color:#222;text-align:center;">
+    <div style="font-size:1.8rem;">🌱</div>
+    <div style="font-weight:700;margin:4px 0;">5. Recovery</div>
+    <div style="font-size:0.85rem;">80 % of loss regained?<br/>months to recovery</div>
+  </div>
+  <div style="align-self:center;font-size:1.6rem;color:#888;">➜</div>
+  <div style="flex:1 1 130px;max-width:170px;background:#e3eef6;border-top:5px solid #2e86c1;border-radius:10px;padding:12px;color:#222;text-align:center;">
+    <div style="font-size:1.8rem;">🌳</div>
+    <div style="font-weight:700;margin:4px 0;">6. Land-cover comparison</div>
+    <div style="font-size:0.85rem;">recovery times<br/>by land-cover class</div>
+  </div>
+</div>
+
+1. **Burned cells:** select all 0.25° cells in Europe that burned between 2003 and 2022 in the ESA CCI Fire product. To keep only reliable, clearly burned cells, a cell must have at least **90 % observed area**, at least **70 % burnable area** and at least **1 km² burned area**, and its dominant burned vegetation class must be a **forest or natural-vegetation class**: mosaic natural vegetation, broadleaved evergreen, broadleaved deciduous, needle-leaved or mixed forest, mosaic tree and shrub, or flooded forest (croplands, grasslands, shrublands, sparse vegetation, urban and other classes are excluded). **Fire severity** is the fraction of a cell's burnable area that burned: the burned area (m²) divided by the burnable area, which is the calculated area of the 0.25° cell multiplied by its fraction of burnable area (both from the Fire CCI product).
+2. **Time series and preprocessing:** extract the 8-day time series of the three vegetation indicators (NDVI, kNDVI, NIRv) for each burned cell and decompose them with **STL** (Seasonal-Trend decomposition using Loess). All further steps use the **trend** component, i.e. the signal with the seasonal cycle removed. Cells with more than 20 % missing values are skipped.
+3. **Pre-fire baseline:** the mean and standard deviation of the trend over the **three years before the fire year**.
+4. **Fire impact:** the impact is **significant** if the lowest trend value within **24 months** after the start of the fire year falls more than **two standard deviations** below the baseline mean.
+5. **Recovery:** a cell counts as **recovered** once its trend has regained **80 % of the fire-induced loss**. Recovery time is counted in months from the start of the fire year. This follows the 80 % benchmark of [White et al. (2017)](https://doi.org/10.1016/j.rse.2017.03.035), scaled by the size of the disturbance as in the Recovery Indicator ([Kennedy et al., 2012](https://doi.org/10.1016/j.rse.2011.09.024)), because vegetation-index drops are much smaller than the NBR drops that the original metric was designed for.
+6. **Land-cover comparison:** recovery times are compared between the dominant **land-cover classes** of the burned cells.
 
 ## Results
 #### How hard did the fire hit?
@@ -166,66 +226,6 @@ The indicators disagree on **how often** recovery is reached: **60.7 %** of dist
 
 The **timing** of recovery, in contrast, is very similar, with medians of about **3.5 to 4 years** for all three indicators, so whether a forest counts as "back to baseline" depends partly on **which lens** we look through.
 
-## Data and Methods
-
-#### Datasets
-Burned areas come from the **ESA CCI Fire** gridded burned-area product. Vegetation dynamics were analysed with **three vegetation indicators** from the **Earth System Data Cube (ESDC) v3.0.1**, provided through DeepESDL. Both datasets share the same **0.25° grid (about 25 km)**, so every burned grid cell can be matched directly to its vegetation time series.
-
-| **Dataset** | **What it measures** | **Source** | **Resolution** | **Period used** | **Used for** |
-| --- | --- | --- | --- | --- | --- |
-| **ESA CCI Fire Burned Area** (gridded, v5.1) | Burned area per grid cell, also split by vegetation class | MODIS Terra | 0.25°, monthly | 2003–2022 | Burned cells, fire year, fire severity and dominant vegetation type |
-| **NDVI** | Vegetation greenness and photosynthetic activity | MODIS Terra/Aqua (MCD43C4, C6.1) | 0.25°, 8 days | 2000–2021 | Vegetation indicator: baseline, fire impact, recovery |
-| **kNDVI** | Non-linear NDVI, less prone to saturation in dense vegetation | MODIS Terra/Aqua (MCD43C4, C6.1) | 0.25°, 8 days | 2000–2021 | Vegetation indicator: baseline, fire impact, recovery |
-| **NIRv** | Near-infrared reflectance of vegetation, linked to canopy structure and productivity | MODIS Terra/Aqua (MCD43C4, C6.1) | 0.25°, 8 days | 2000–2021 | Vegetation indicator: baseline, fire impact, recovery |
-
-The vegetation types come directly from the Fire CCI product, which reports for each cell how much of the burned area fell into each land-cover class. Each burned cell is assigned the class with the **largest burned area**.
-
-#### Methodology workflow
-<div style="display:flex;flex-wrap:wrap;align-items:stretch;justify-content:center;gap:6px;margin:1.5rem 0;font-family:inherit;">
-  <div style="flex:1 1 130px;max-width:170px;background:#fdecea;border-top:5px solid #c0392b;border-radius:10px;padding:12px;color:#222;text-align:center;">
-    <div style="font-size:1.8rem;">🔥</div>
-    <div style="font-weight:700;margin:4px 0;">1. Burned cells</div>
-    <div style="font-size:0.85rem;">ESA CCI Fire<br/>+ quality filters</div>
-  </div>
-  <div style="align-self:center;font-size:1.6rem;color:#888;">➜</div>
-  <div style="flex:1 1 130px;max-width:170px;background:#fdf0e3;border-top:5px solid #e67e22;border-radius:10px;padding:12px;color:#222;text-align:center;">
-    <div style="font-size:1.8rem;">📈</div>
-    <div style="font-weight:700;margin:4px 0;">2. Vegetation indices</div>
-    <div style="font-size:0.85rem;">3 ESDC indicators<br/>STL → trend</div>
-  </div>
-  <div style="align-self:center;font-size:1.6rem;color:#888;">➜</div>
-  <div style="flex:1 1 130px;max-width:170px;background:#fdf7dc;border-top:5px solid #d4a017;border-radius:10px;padding:12px;color:#222;text-align:center;">
-    <div style="font-size:1.8rem;">📏</div>
-    <div style="font-weight:700;margin:4px 0;">3. Pre-fire baseline</div>
-    <div style="font-size:0.85rem;">mean ± SD<br/>3 years before fire</div>
-  </div>
-  <div style="align-self:center;font-size:1.6rem;color:#888;">➜</div>
-  <div style="flex:1 1 130px;max-width:170px;background:#eef6e2;border-top:5px solid #8bb93a;border-radius:10px;padding:12px;color:#222;text-align:center;">
-    <div style="font-size:1.8rem;">⚡</div>
-    <div style="font-weight:700;margin:4px 0;">4. Fire impact</div>
-    <div style="font-size:0.85rem;">drop below<br/>mean − 2 SD?</div>
-  </div>
-  <div style="align-self:center;font-size:1.6rem;color:#888;">➜</div>
-  <div style="flex:1 1 130px;max-width:170px;background:#e3f3e6;border-top:5px solid #27ae60;border-radius:10px;padding:12px;color:#222;text-align:center;">
-    <div style="font-size:1.8rem;">🌱</div>
-    <div style="font-weight:700;margin:4px 0;">5. Recovery</div>
-    <div style="font-size:0.85rem;">80 % of loss regained?<br/>months to recovery</div>
-  </div>
-  <div style="align-self:center;font-size:1.6rem;color:#888;">➜</div>
-  <div style="flex:1 1 130px;max-width:170px;background:#e3eef6;border-top:5px solid #2e86c1;border-radius:10px;padding:12px;color:#222;text-align:center;">
-    <div style="font-size:1.8rem;">🌳</div>
-    <div style="font-weight:700;margin:4px 0;">6. Land-cover comparison</div>
-    <div style="font-size:0.85rem;">recovery times<br/>by land-cover class</div>
-  </div>
-</div>
-
-1. **Burned cells:** select all 0.25° cells in Europe that burned between 2003 and 2022 in the ESA CCI Fire product. To keep only reliable, clearly burned cells, a cell must have at least **90 % observed area**, at least **70 % burnable area** and at least **1 km² burned area**, and its dominant burned vegetation class must be a **forest or natural-vegetation class**: mosaic natural vegetation, broadleaved evergreen, broadleaved deciduous, needle-leaved or mixed forest, mosaic tree and shrub, or flooded forest (croplands, grasslands, shrublands, sparse vegetation, urban and other classes are excluded). **Fire severity** is the fraction of a cell's burnable area that burned: the burned area (m²) divided by the burnable area, which is the calculated area of the 0.25° cell multiplied by its fraction of burnable area (both from the Fire CCI product).
-2. **Time series and preprocessing:** extract the 8-day time series of the three vegetation indicators (NDVI, kNDVI, NIRv) for each burned cell and decompose them with **STL** (Seasonal-Trend decomposition using Loess). All further steps use the **trend** component, i.e. the signal with the seasonal cycle removed. Cells with more than 20 % missing values are skipped.
-3. **Pre-fire baseline:** the mean and standard deviation of the trend over the **three years before the fire year**.
-4. **Fire impact:** the impact is **significant** if the lowest trend value within **24 months** after the start of the fire year falls more than **two standard deviations** below the baseline mean.
-5. **Recovery:** a cell counts as **recovered** once its trend has regained **80 % of the fire-induced loss**. Recovery time is counted in months from the start of the fire year. This follows the 80 % benchmark of [White et al. (2017)](https://doi.org/10.1016/j.rse.2017.03.035), scaled by the size of the disturbance as in the Recovery Indicator ([Kennedy et al., 2012](https://doi.org/10.1016/j.rse.2011.09.024)), because vegetation-index drops are much smaller than the NBR drops that the original metric was designed for.
-6. **Land-cover comparison:** recovery times are compared between the dominant **land-cover classes** of the burned cells.
-
 ## Conclusions
 #### Key findings
 - **Recovery proportions differ between land-cover classes.** Broadleaved evergreen forest (BEF), mosaic tree and shrub (MTS) and flooded forest (FLD) show a recovery proportion close to **100 %**, with nearly all evaluated cells regaining at least 80 % of their fire-induced loss. These classes have considerably smaller sample sizes than the others, so their high rates should be interpreted cautiously. Most of the remaining classes recover in about **80 %** of cases, whereas mosaic natural vegetation (MNV) has the lowest rate, at around **30 %**.
@@ -244,13 +244,13 @@ The vegetation types come directly from the Fire CCI product, which reports for 
 - **Larger and more balanced samples** across land-cover classes, together with information on fire severity and pre-fire conditions, would help to explain differences in recovery trajectories.
 - **Comparing recovery across climatic and biogeographical regions** could reveal how environmental conditions shape post-fire vegetation dynamics.
 
-## Open Science
+## <!--{ as="div" }--> Open Science
 | **Name** | **Type** | **Agency / Provider** | **Description / Usage** |
 | --- | --- | --- | --- |
 | **[ESA CCI Fire Burned Area (gridded, v5.1)](https://climate.esa.int/en/projects/fire/)** | Dataset | ESA Climate Change Initiative | Monthly burned area on a 0.25° grid (`ESACCI-L4_FIRE-BA-MODIS-2001-2022-fv5.1.zarr`), used for burned cells, fire year, fire severity and dominant vegetation type. |
 | **[Earth System Data Cube v3.0.1](https://www.earthsystemdatalab.net/)** | Dataset | DeepESDL / ESDC | Vegetation indicators NDVI, kNDVI and NIRv at 0.25° and 8 days (`esdc-8d-0.25deg-1x720x1440-3.0.1.zarr`), used to derive the pre-fire baseline, fire impact and recovery. |
 | **[DeepESDL](https://www.earthsystemdatalab.net/)** | Platform | ESA / Brockmann Consult | Cloud-based Jupyter environment used for data access, time-series extraction and the full analysis workflow. |
-| **[EO Dashboard](https://eodashboard.org/explore/?x=15.0000&y=48.0000&z=4.0000&datetime=2025-09-19&template=expert)** | Platform | EO Dashboard Consortium (ESA, NASA, JAXA) | Base layers, NDVI map layer and the narrative editor used to present this story. |
+| **[EO Dashboard](https://eodashboard.org)** | Platform / Web Tool | EO Dashboard Consortium (ESA, NASA, JAXA) | Base layers, NDVI map layer and the narrative editor used to present this story. |
 | **[statsmodels](https://www.statsmodels.org/)** | Tool | Open source | STL decomposition of the vegetation time series. |
 | **[xcube](https://xcube.readthedocs.io/)** | Tool | Open source | Access to the Earth System Data Cube on DeepESDL. |
 | **[ESA Climate Toolbox](https://climate.esa.int/en/data/toolbox/)** | Tool | ESA Climate Change Initiative | Access to the ESA CCI Fire product. |
@@ -258,7 +258,7 @@ The vegetation types come directly from the Fire CCI product, which reports for 
 
 #### Notebook
 Access the notebook to reproduce the study workflow.
-<iframe width="100%" height="600" src="https://jupyterhub.deepesdl-v2.eox.at/hub/user-redirect/lab/tree/sciencehub-challenges-user-data/processing/team-3/main.ipynb" frameborder="0"></iframe>
+<iframe width="100%" height="600" src="" frameborder="0"></iframe>
 
 #### References
 - Forzieri, G., Dakos, V., McDowell, N. G., Ramdane, A., & Cescatti, A. (2022). Emerging signals of declining forest resilience under climate change. *Nature*, 608, 534–539. https://doi.org/10.1038/s41586-022-04959-9
@@ -276,7 +276,5 @@ Access the notebook to reproduce the study workflow.
 - White, J. C., Wulder, M. A., Hermosilla, T., Coops, N. C., & Hobart, G. W. (2017). A nationwide annual characterization of 25 years of forest disturbance and recovery for Canada using Landsat time series. *Remote Sensing of Environment*, 194, 303–321. https://doi.org/10.1016/j.rse.2017.03.035
 
 
-## Contributors
-| **Role** | **Name** |
-| --- | --- |
-| Authors | Jakob Everke, Kyzer Gerez, Jonas Siethoff |
+### Contributors
+Jakob Everke, Kyzer Gerez (TU Wien) and Jonas Siethoff (Ruhr University Bochum)
