@@ -105,130 +105,136 @@ Explore the response and recovery of different landuse types during the 2018/20 
 ![workflow.png](https://raw.githubusercontent.com/ESA-eodashboards/eodashboard-narratives/127f0535702b65d892654ca2f22017a2a8281d88/assets/HannahKemper/workflow-1795102175032.png)
 *Methodology workflow.*
 
-The workflow combined landcover datasets with visual inspection and literature research. The Data processing looked into NDVI time-series analysis and Dheed extreme data processing for identifying the location and gravity of drought impacts.
+In this study we assess how different land cover types respond to, and recover from an extreme drought in Angola. We focus on the 2018-2020 drought which is documented in literature and confirm it using the Dheed extreme-event dataset 90-day precipitation–evapotranspiration index (PEI-90) in order to capture the seasonality of the drought and to better define the event's dates and spatial extent.
+
+We susequently analyse the vegetation signal (NDVI) through time for forest, rainfed cropland, irrigated cropland, and grassland, both in absolute values and as standardized anomalies, to identify which land cover type was impacted the most. For pixels clearly affected by the drought and dominated by a single land cover type, we quantify resilience through the impact magnitude, the recovery time, and rate; and two indicators of the system's stability before the event: the variance and the lag-1 autocorrelation of NDVI residual
 
 
 
 ## Results
-**Q1:** How do different landcover types behave before, during and after a drought? Is there any difference visible during the recovery?
 
-![basic_ts_ndvi_all_landcovers (1).jpg](https://raw.githubusercontent.com/ESA-eodashboards/eodashboard-narratives/92f3669788faccff93042ca65c48545ceadb7880/assets/HannahKemper/basictsndvialllandcovers-1-1795122923083.jpg)
-**Fig. 6:** Drought occurence by land cove type
+The identification of drought impacts and periods was informed by literature analysis and the PEI-90 index from the DHEED dataset, that shows strong evapotranspiration anomalies.
 
-Looking at generic NDVI mean values across the study areas, there is very little difference visible for the identified drought period. It is crucial to consider landcover types and ecosystems while studying drought impacts.
-While splitting the NDVI mean values into different landcover types, more differences are visible.
+![drought_timeseries_panels_PEI90.jpg](https://raw.githubusercontent.com/ESA-eodashboards/eodashboard-narratives/71b10b5c9925c19e4c3dcdc19bbd4a8bc2cee588/assets/HannahKemper/droughttimeseriespanelsPEI90-1797412721665.jpg)
+**Fig. 6:** Drought occurence by land cover type
 
+Drought occurrence varies considerably across land cover types.
+Irrigated cropland exhibits the highest individual peaks, occasionally reaching 90–100% of pixels affected. Grasslands show intermediate peaks (up to approximately 45%), while forests and rainfed croplands generally remain below 35%. However, the small irrigated sample (n = 18 pixels) makes these extreme values less representative.
 
-![basic_ts_std_ndvi_anom_all_landcovers (2).jpg](https://raw.githubusercontent.com/ESA-eodashboards/eodashboard-narratives/fc6ca2cbf58f51b4c6bf4da3fdea0dfcf925a816/assets/HannahKemper/basictsstdndvianomalllandcovers-2-1795162713346.jpg)
-**Fig. 7:** NDVI time-series over different landcover
+Drought events are episodic, with recurring peaks across multiple land cover types.
+Several periods, particularly around 2009, 2011, 2016–2017, and 2021, show elevated drought occurrence across different land cover categories. This suggests that drought conditions affect multiple land cover types, although the magnitude and timing of impacts differ.
 
-Forests:
-- Forest anomalies fluctuate around zero throughout the record.
-- During drought (2019 especially), several strong negative anomalies occur (down to -1.5).
-- Recovery is relatively quick, with values frequently returning near normal or slightly positive levels during 2020-2021.
+The analysed drought period (2018–2020) shows contrasting responses among land cover types.
+During the highlighted period, grasslands and rainfed croplands exhibit recurring moderate drought peaks, while forests show relatively limited drought occurrence. Irrigated cropland displays a pronounced peak near the beginning of the period but little subsequent activity. This indicates spatial differences in drought exposure across land cover types.
 
-Rainfed cropland:
-- Clear decline in anomalies during 2019.
-- Prolonged negative phase between mid-2019 and early 2020.
-- Lowest values reach approximately -1.4 to -1.5.
-- Some recovery in 2020, but variability remains high through 2021.
+![event_extent_studyarea_PEI90.jpg](https://raw.githubusercontent.com/ESA-eodashboards/eodashboard-narratives/eb5b47e91c019ccee5f973ecd696c3cbebad0eea/assets/HannahKemper/eventextentstudyareaPEI90-1797412870956.jpg)
 
-Irrigated cropland:
-- Largest overall variability of all land-cover types.
-- Strong negative anomalies in 2019, some approaching -2.
-- Strong positive anomalies later (up to +2).
-- Noticeable recovery beginning in 2020 and particularly during parts of 2021.
+**Fig. 7:** Affected pixels per landcover type and number of drought days in their spatial extent
 
-Grassland:
-- The strongest and most prolonged decline in NDVI during 2019.
-- Rapid losses in vegetation greenness when water becomes limiting.
-- A relatively rapid recovery once conditions improve.
+Irrigated cropland shows the highest proportion of affected pixels (89%), followed by grassland (63%). Forests (40%) and rainfed cropland (36%) exhibit considerably lower proportions. This suggests that drought exposure is unevenly distributed across land cover types, with irrigated areas and grasslands showing particularly widespread impacts.
 
-This behaviour is typical of grass-dominated ecosystems because: Grasses have shallow root systems and depend heavily on recent rainfall. Productivity responds quickly to changes in water availability. Recovery can also be rapid since grasses have shorter growth cycles than forests or shrublands.
-
-![first_order_autocorrelation.jpg](https://raw.githubusercontent.com/ESA-eodashboards/eodashboard-narratives/08c07def60e43c63cce690a80118b83c81783ae7/assets/HannahKemper/firstorderautocorrelation-1795123033146.jpg)
-**Fig. 8:** First order autocorrelation and de-seasonalized NDVI per landcover type
-
-This graph depicts the legacy of previous NDVI values for current values, where a higher auto-correlation results in slower vegetation changes and current conditions are heavily influenced by previous conditions. In drought studies, a rise in autocorrelation is often considered an early warning signal of ecosystem stress.
-The shaded drought period generally coincides with:
-
-- Elevated autocorrelation in several land-cover types.
-- Particularly strong increases after 2019.
-- Highest values observed toward 2020-2021.
-
-This suggests that vegetation dynamics became increasingly persistent during the drought period, meaning that vegetation conditions were more strongly dependent on previous months and less capable of rapid recovery.
-
-Although forests remained relatively productive in the anomaly graph, this autocorrelation analysis suggests that forests nonetheless became more sensitive to prolonged stress.
-Both cropland classes showed an increase in auto-correlation suggesting that the irrigation practices did not shield sufficiently to avoid any long-term impacts.
-Grasslands show the strongest increase in auto-correlation, demonstrating the higher vulnerability to drought periods affecting the NDVI values.
-
-![boxplots_ndvi_absolute.jpg](https://raw.githubusercontent.com/ESA-eodashboards/eodashboard-narratives/70f86f44bd6383117435d34f08b5506ca66192c3/assets/HannahKemper/boxplotsndviabsolute-1795123292493.jpg)
-
-**Fig. 9:** NDVI distribution before, during and after the 2018/20 drought per landcover class. The NDVI distribution of the irrigated cropland shows much less variation compared to rainfed cropland.
+Across all land cover types, 45% of pixels experienced at least 10 drought days during the analysed period. However, the spatial distribution reveals considerable differences in drought duration, with localized hotspots experiencing prolonged drought conditions while other areas remain relatively unaffected.
 
 
-![basic_ts_std_ndvi_anom_agriculture.jpg](https://raw.githubusercontent.com/ESA-eodashboards/eodashboard-narratives/2e52a993f91f9f4d4fb1c12a722f32a4fe796c15/assets/HannahKemper/basictsstdndvianomagriculture-1795123587760.jpg)
-**Fig. 10:** NDVI distribution of rainfed and irrigated cropland during drought event.
+![basic_ts_ndvi_landcover_PEI90.jpg](https://raw.githubusercontent.com/ESA-eodashboards/eodashboard-narratives/249c7fc52b13a9ee2048e426a4d7ce1e96e991d7/assets/HannahKemper/basictsndvilandcoverPEI90-1797413002697.jpg)
+
+**Fig. 8:** NDVI time-series of each landcover class
+
+Forests consistently exhibit the highest NDVI values (0.45–0.75), indicating relatively dense and persistent vegetation cover. Irrigated and rainfed croplands show intermediate NDVI values (approximately 0.35–0.65), while grasslands generally display the lowest values (0.30–0.57). This highlights differences in vegetation density and seasonal dynamics across land cover types.
+
+All four land cover categories exhibit pronounced annual NDVI cycles, reflecting seasonal changes in vegetation greenness. Grasslands and croplands show the largest seasonal fluctuations, with NDVI frequently declining to 0.30–0.40 during low-vegetation periods. Forests maintain comparatively high NDVI values throughout the year, suggesting greater stability in vegetation greenness.
+
+During the highlighted period, grasslands reach NDVI values of approximately 0.30, while irrigated and rainfed croplands experience seasonal minima around 0.35–0.40. Forest NDVI remains comparatively stable, although seasonal declines are also visible. These patterns suggest that grasslands and agricultural vegetation may be more sensitive to seasonal water limitations, but further comparison with historical seasonal baselines is needed to isolate drought-related impacts.
+
+![ndvi_zscore_panels_PEI90.jpg](https://raw.githubusercontent.com/ESA-eodashboards/eodashboard-narratives/c2fab76d21343228a1d7695a13df7e0befd6bc51/assets/HannahKemper/ndvizscorepanelsPEI90-1797413043184.jpg)
+**Fig. 9:** Monthly standardised NDVI anomalies by land cover type
+
+Irrigated cropland exhibits the strongest fluctuations in standardised NDVI anomalies, ranging approximately from −2.4 to +1.9, indicating substantial variability in vegetation greenness relative to historical conditions. Grasslands and rainfed croplands show moderate fluctuations, while forests generally maintain anomalies closer to zero, suggesting comparatively stable vegetation conditions.
+
+Following the pronounced negative anomalies in 2018–2019, grasslands and rainfed croplands return to positive NDVI anomalies during 2020, suggesting a recovery in vegetation greenness. Irrigated croplands also show positive anomalies toward the end of the analysed period, although fluctuations remain substantial. Forests exhibit smaller deviations throughout, indicating a more consistent vegetation response.
 
 
 
-**Q2:** Which landcover type shows the biggest drought impact? Where was the drought impact located in Southern Angola?
+#### Resilience measures
 
-The Dheed dataset indicates areas which experienced drought stress according the PEI 1st percentile.
+![ndvi_ar1_panels_drought_extent_PEI90.jpg](https://raw.githubusercontent.com/ESA-eodashboards/eodashboard-narratives/844fff298a38b482cfe186f78990f9fcc85cb3ce/assets/HannahKemper/ndviar1panelsdroughtextentPEI90-1797413170913.jpg)
+**Fig. 10:** Lag-1 autocorrelation of NDVI anomalies by land cover type
 
-![event_dheed_angola.png](https://raw.githubusercontent.com/ESA-eodashboards/eodashboard-narratives/6ea6f26028a9f88fcf8fd7cf920b9d34df8bd2a1/assets/HannahKemper/eventdheedangola-1795123706038.png)
-**Fig. 11:** Drought affected pixels per landcover category.
+During the highlighted period, grasslands maintain consistently high autocorrelation values (approximately 0.61–0.63), while rainfed croplands reach a local maximum of approximately 0.60 around late 2018. Forests also exhibit relatively elevated values (around 0.45–0.49), whereas irrigated croplands show a gradual decline from approximately 0.56 to 0.52. These patterns indicate contrasting changes in vegetation anomaly persistence during the drought period.
 
-Grassland:
-- Grasslands show the highest drought impact during this event.
-- The orange curve reaches approximately 32% affected area, meaning almost one-third of grassland pixels experienced extreme moisture deficit.
-- Grasslands frequently show large peaks through the record, indicating high sensitivity to drought variability.
+Between 2003 and 2021, forests and grasslands exhibit an overall increase in autocorrelation, although substantial fluctuations occur throughout the record. Rainfed croplands show a pronounced decline around 2008–2010, followed by increasing autocorrelation after 2011. Irrigated croplands display a similar decline around 2009–2010, followed by recovery and subsequent fluctuations. These variations suggest that vegetation anomaly persistence is not constant over time and may reflect changing environmental conditions.
 
-Rainfed cropland:
-- Rainfed cropland records about 18% affected area.
-- This is above the overall land average and suggests substantial agricultural exposure.
-- Since rainfed systems rely directly on precipitation, their response is expected to be strong.
 
-Forest:
-- Forests show about 15% affected area.
-- Although affected, forests appear slightly less impacted than rainfed cropland and substantially less than grasslands.
-- This suggests greater drought buffering capacity, likely due to deeper rooting systems.
 
-Irrigated cropland:
-- Irrigated cropland shows 0% affected pixels during this event.
-- This strongly suggests that irrigation mitigated moisture stress sufficiently to prevent conditions from reaching the extreme drought threshold.
-- Alternatively, the irrigated cropland area may be relatively small and located outside the drought core.
 
-![ndvi_after_drought_angola.jpg](https://raw.githubusercontent.com/ESA-eodashboards/eodashboard-narratives/e4fb9903bc7f48a901460cde20f2631e47b32336/assets/HannahKemper/ndviafterdroughtangola-1795124093289.jpg)
-**Fig. 12:** Drought recovery trajectory after the end of drought.
+![ndvi_variance_panels_drought_extent_PEI90.jpg](https://raw.githubusercontent.com/ESA-eodashboards/eodashboard-narratives/3aa9ba179df741c613cd4a6c426231874943b649/assets/HannahKemper/ndvivariancepanelsdroughtextentPEI90-1797413233806.jpg)
+**Fig. 11:** Variance of NDVI anomalies by land cover type
 
-- Grassland shows strong and sustained recovery with positive anomalies after 100 days
-- Forests show heterogeneous results in the recovery, with positive and negative anomalies, which shows that there are further indicators to consider
-- Cropland recovers quickly after drought but anomalies are closer to 0 compared to grassland. Crop types and planting are decisive.
+Forests exhibit a pronounced increase in NDVI anomaly variance, particularly after 2016, rising from approximately 0.6 to 1.3 by 2021. Irrigated croplands show a similar increase, reaching approximately 1.15, while rainfed croplands increase from around 0.4 to 0.95. In contrast, grasslands maintain relatively stable variance values (approximately 0.4–0.6), suggesting comparatively consistent short-term vegetation variability.
 
-![resilience_maps_studybox (1).png](https://raw.githubusercontent.com/ESA-eodashboards/eodashboard-narratives/b7b00ea3578060553585df278a8ddc2b2fbae263/assets/HannahKemper/resiliencemapsstudybox-1-1795124693167.png)
-**Fig. 13:** Resilience maps.
+During the highlighted period, forests, irrigated croplands, and rainfed croplands exhibit variance values above their respective historical means. Forest variance increases from approximately 1.1 to 1.2, while irrigated croplands maintain values around 1.0. Rainfed croplands also show a progressive increase from approximately 0.65 to 0.85. Grasslands, however, remain comparatively stable at approximately 0.55–0.60.
+The sustained increase in variance observed in forests and croplands indicates greater fluctuations in vegetation anomalies, potentially reflecting increasing sensitivity to environmental variability.
 
-The spatial distribution of the recovery rate and variance shows spatial patterns, that could be connected to landcover classes. The main constraint of this approach is the spatial resolution of the NDVI data used.
 
-![resilience_by_landcover.png](https://raw.githubusercontent.com/ESA-eodashboards/eodashboard-narratives/67f264a4a5e9b73cce2bc0853d9b7623a80dbdf7/assets/HannahKemper/resiliencebylandcover-1795124436198.png)
+![stability_maps_PEI90.jpg](https://raw.githubusercontent.com/ESA-eodashboards/eodashboard-narratives/bdcb4bc01af0789b95349cbc08548dc8db92b7d7/assets/HannahKemper/stabilitymapsPEI90-1797413281089.jpg)
 
-**Fig. 14:** Resilience matrix of landcover types.
+**Fig. 12:** Variance and lag-autocorrelation of NDVI anomalies in spatial extent
 
-Looking at the recovery rate (standard deviation getting back to -1 minus the lowest standard deviation in the month) forests show the highest variance in recovery, meaning that there is heterogeneous recovery time across the forest cover class. Rainfed cropland and grasslands shows more homogeneous recovery time.
+Before the drought, NDVI anomaly variance is generally low to moderate (approximately 0.3–1.0) across the study area. During the drought, pronounced increases occur in the central-southern region, particularly between 17–21°E and 12–15°S, where variance exceeds 2.0–3.0 in several locations. This indicates substantially greater fluctuations in vegetation greenness during the drought period, suggesting increased vegetation instability in these areas.
+
+Before the drought, lag-1 autocorrelation generally ranges between 0.2 and 0.6, with higher values concentrated in southern areas. During the drought, autocorrelation increases to approximately 0.6–0.7 across parts of the central-southern region, particularly between 17–21°E and 12–15°S. This suggests that vegetation anomalies became more persistent, potentially indicating slower vegetation recovery from environmental disturbances. However, some northern areas exhibit declining autocorrelation, highlighting spatially contrasting responses.
+
+The central-southern region, particularly around 18–21°E and 13–15°S, exhibits simultaneous increases in NDVI anomaly variance and lag-1 autocorrelation during the drought. This spatial coincidence is consistent with potential critical slowing down, where vegetation becomes increasingly variable and slower to recover from disturbances. However, the relationship is not uniform across the study area, indicating that vegetation stability responses are spatially heterogeneous.
+
+
+
+![stability_boxplots_PEI90.jpg](https://raw.githubusercontent.com/ESA-eodashboards/eodashboard-narratives/65ba45b15114620fa3a1ca8ddd8d8922200abd24/assets/HannahKemper/stabilityboxplotsPEI90-1797413349728.jpg)
+
+**Fig. 13:** Stability of NDVI anomalies before and during the 2018-2020 drought by land cover type
+
+All land cover types exhibit an increase in median NDVI anomaly variance during the drought period, although the magnitude differs considerably. Forests show the strongest increase, with median variance rising from approximately 0.65 to 0.95, followed by irrigated croplands (0.62 to 0.88) and rainfed croplands (0.40 to 0.68). Grasslands exhibit relatively stable variance (approximately 0.45), suggesting comparatively limited changes in vegetation variability.
+
+
+![ndvi_anomaly_boxplots_PEI90.jpg](https://raw.githubusercontent.com/ESA-eodashboards/eodashboard-narratives/259e4a3bb0b50b2f5093d183659931abdbba26e7/assets/HannahKemper/ndvianomalyboxplotsPEI90-1797413412321.jpg)
+**Fig. 14:** Trajectory of NDVI anomalies throughout the drought event by land cover type
+
+Irrigated croplands show the largest decline in median NDVI anomalies, from approximately +0.7 before the drought to −0.8 during the drought. Rainfed croplands also experience substantial negative anomalies, with median values approaching −0.7. Both agricultural categories approach the z = −1 impact threshold, with portions of their distributions falling below it. Forests and grasslands exhibit comparatively moderate declines, suggesting differences in vegetation responses across land cover types.
+
+Following the drought, forests, irrigated croplands, and grasslands return to positive median NDVI anomalies, suggesting a recovery toward or above historical vegetation greenness levels. However, rainfed croplands maintain negative median anomalies (approximately −0.8) and exhibit considerable variability, with some observations falling below −2. This suggests that rainfed agricultural vegetation may experience more persistent reductions in greenness, whereas other land cover types show stronger signs of recovery.
+
+
+![recovery_metrics_PEI90.jpg](https://raw.githubusercontent.com/ESA-eodashboards/eodashboard-narratives/179cdbe20fdd04f87662f2add5fc76149847f16c/assets/HannahKemper/recoverymetricsPEI90-1797413469248.jpg)
+**Fig. 15:** Impact and recovery time and rate by land cover type
+
+Forests exhibit substantial negative NDVI anomalies, with a median impact of approximately −3.2 and extreme values reaching −8.8. Rainfed croplands also experience pronounced impacts, with a median anomaly of approximately −3.7, followed by irrigated croplands (−3.1). Grasslands show comparatively moderate impacts (median approximately −2.2). These results indicate that forests and rainfed croplands experience particularly severe reductions in vegetation greenness among the clearly affected pixels.
+
+Irrigated croplands exhibit the highest recovery proportion (94%), followed by grasslands (89%) and forests (87%). In contrast, only 70% of affected rainfed cropland pixels recover according to the defined threshold (NDVI anomaly ≥ −0.5 for three consecutive months). This suggests that rainfed croplands experience more persistent vegetation impacts, potentially reflecting greater dependence on rainfall availability and limited capacity to compensate for water deficits.
+
+Forests exhibit the shortest median recovery time (approximately 3 months) and the highest median recovery rate (1.2 standard deviations per month). Irrigated croplands also recover relatively quickly (median approximately 4 months), while grasslands and rainfed croplands require longer periods, with median recovery times of approximately 7 and 9 months, respectively. Grasslands show the lowest median recovery rate (approximately 0.35 standard deviations per month), indicating slower vegetation recovery despite their relatively high recovery success.
+
+
+![impact_map_PEI90.jpg](https://raw.githubusercontent.com/ESA-eodashboards/eodashboard-narratives/d978ee924f1bf7f0ccb79aff5861d9e41eef48bf/assets/HannahKemper/impactmapPEI90-1797413576226.jpg)
+**Fig. 16:** Drought impact by land cover type
+
+Drought impacts are spatially heterogeneous, with the strongest vegetation declines concentrated in central and southern regions. Forests and rainfed croplands exhibit particularly severe vegetation impacts.Even within the same land cover type, NDVI anomalies show substantial spatial variability. For example, forest pixels in the central-southern region exhibit both moderate and extremely negative anomalies, while grasslands show localized areas of stronger impacts surrounded by less severely affected pixels. This suggests that drought impacts are influenced not only by land cover type but potentially also by local environmental conditions, including soil moisture availability, topography, and vegetation characteristics.
 
 
 
 
 ## Conclusions
 
-Drought is a spatially and temporally complex phenomenon affecting vast areas and diverse ecosystems. The slow-onset nature of drought affects livelihoods and local population. The conducted study implies that grasslands are the most drought-sensitive land-cover type with up to 32% of all pixels affected by drought in 2019 and negative anomalies of -2 standard deviations. Although grasslands experienced the strongest drought-induced declines, they also showed the most pronounced post-drought greening. NDVI anomalies shifted from strongly negative values during drought to sustained positive anomalies for much of the year following drought termination. This indicates high sensitivity to rainfall deficits but also a strong capacity for recovery when water becomes available.
+The results show that the drought event can be clearly identified in both the DHEED data and the NDVI time-series, with the latter being showing the strongest change in behaviour. Considering the landcover, grassland was the most affected in temporal and spatial scale. Especially in Southern Angola almost 63% of all pixels were affected by drought, acumultating the most drought classified days all over. Graslands also showed the strongest negative NDVI anomalies during the 2018-2020 period with values persisting around -2 standard deviation for all of the the year 2019. During the same period other landcover types such as forest and croplands do not show such distinct effects.
 
-Forests have the highest median recovery rates but also show the greatest variability, indicating that the vegetation recovery could depend on the plant composition and other external factors.
+After masking only for drought-affected pixels the impacts start to differ. Rainfed croplands have overall strong negative NDVI anomalies across all pixels, staying low even beyond the drought period. Grasslands and forested areas are the landcover types that were affected the most having the strongest negative NDVI anomalies, thought a subset of all pixels was affected only.
 
-Rainfed croplands repeatedly showed negative NDVI anomalies during drought and had 18% of pixels affected during the 2019 event. In contrast, irrigated croplands were largely unaffected during that event (0% affected pixels), demonstrating the buffering effect of irrigation against short-term moisture deficits. However, irrigated systems still showed increased autocorrelation during prolonged drought, suggesting that irrigation does not completely eliminate drought stress.
+Considering the tests for resilience it can be said that grasslands were overall not too much affected by the drought event, meanwhile forests and rainfed cropland show a significant increase in autocorrelation starting 2-3 years before the drought. This behaviour peaks in 2018 at the drought onset with the increase of NDVI anomaly variance by up to 100%. Grassland at the same time showed a lower increase in NDVI anomaly variance of 30-50%.
 
-The lag-1 autocorrelation (AR1) analysis showed increasing persistence during the 2018-2021 drought period. Higher autocorrelation means vegetation conditions became more dependent on previous conditions and less able to recover quickly from disturbance. This pattern suggests a general decline in ecosystem resilience during prolonged drought.
+The recovery rates differ substantially between the land cover types. Mean pixels of forest areas show a pre-drought status approximately 3 months after the drought offset, meanwhile grasslands and rainfed cropland reach recovery only after 7-9 months.
+
+**Take-away messages:**
+1. Drought exposure and vegetation sensitivity differ considerably across landscapes, highlighting the importance of land-cover-specific vulnerability assessments.
+2. Vegetation stability responds differently across land cover types, with forests and rainfed croplands showing potential signals of reduced resilience that requires further investigation.
+3. Rainfed croplands emerge as particularly vulnerable to prolonged drought impacts, whereas forests and irrigated croplands demonstrate comparatively rapid recovery among affected pixels.
 
 
 ## <!--{ as="div" }--> Open Science
@@ -269,3 +275,4 @@ All other Figures from authors.
 
 ### Contributors
 Maximilian Losbichler, Carina Villegas-Lituma (Vienna University of Technology) and Hannah Kemper (Ruhr University Bochum)
+![event_extent_studyarea_PEI90.jpg](https://raw.githubusercontent.com/ESA-eodashboards/eodashboard-narratives/e382449a9609a3682b5c1b774695066acc531761/assets/HannahKemper/eventextentstudyareaPEI90-1797412854196.jpg)
