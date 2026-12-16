@@ -275,4 +275,3 @@ All other Figures from authors.
 
 ### Contributors
 Maximilian Losbichler, Carina Villegas-Lituma (Vienna University of Technology) and Hannah Kemper (Ruhr University Bochum)
-![event_extent_studyarea_PEI90.jpg](https://raw.githubusercontent.com/ESA-eodashboards/eodashboard-narratives/e382449a9609a3682b5c1b774695066acc531761/assets/HannahKemper/eventextentstudyareaPEI90-1797412854196.jpg)
