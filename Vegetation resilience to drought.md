@@ -86,14 +86,18 @@ Remote Sensing is a suitable method to study the observed drought impacts and th
 
 **Q1: How do different landcover types behave before, during and after a drought? Is there any difference visible during the recovery?**
 
-**Q2: Which landcover type shows the biggest drought impact? Where was the drought impact located in Southern Angola?**
+**Q2: Which ecosystem shows the biggest drought impact? Where was the drought impact located in Southern Angola?**
 
 ## Data and Methods
 Explore the response and recovery of different landuse types during the 2018/20 drought in Southern Africa focusing on the Southern regions of Angola comparing the time-series of different indicators.
 
-#### Dataset
-- **Source**: ESA CCI Landcover, Irrigated Land (identified through very-high resolution imagery), ESDC Vegetation Indices, Extreme events dataset (Dheed) 
-- **Temporal coverage**: 2000 to 2021
+##### Datasets
+ 
+| Datacube name | Variable name| Description  | Reference* | Region | Time range | Resolution | 
+|:--------------------:|:-----------------------:|:-------------:|:-----------------:|:-----------------:|:-----------------:|:-----------------:|
+| ESA CCI land cover map | lccs_class | <a href="https://maps.elie.ucl.ac.be/CCI/viewer/download/CCI-LC_Maps_Legend.pdf" target="_blank">Land cover classes</a> | <a href="https://maps.elie.ucl.ac.be/CCI/viewer/index.php" target="_blank">Land cover classes</a>, grouped into forest, rainfed cropland, irrigated cropland and grassland | global | 2019 | Yearly; 0.0111° (~ 1.2 km) | <br>
+| ESDC v3.0.1 `esdc-8d-0.25deg-1x720x1440-3.0.1.zarr` | `ndvi` | <a href="https://ntrs.nasa.gov/citations/19740022614" target="_blank">Normalized Difference Vegetation Index</a> (Rouse et al., 1974), computed from MODIS MCD43C4 BRDF-adjusted reflectance | <a href="https://doi.org/10.5067/MODIS/MCD43C4.061" target="_blank">MCD43C4 v061</a> | global, cut to the study box | 2000–2021 (8-day); used 2003–2021 | 8-day; MODIS MCD43C4, 0.05° Climate Modeling Grid (CMG), aggregated to 0.25° in the ESDC. |
+| DHEED extreme events data | pei_30_lt_1st_percentile | Daily flag per cell, 30-day precipitation–evapotranspiration index below its local 1st percentile; defines the drought event and its extent  | <a href="https://zenodo.org/records/11546130" target="_blank">Dheed documentation</a> | global | 2003-2023 | Daily; 0.25° (~ 27.5 km) | <br> 
 
 #### Methodology workflow
 
@@ -109,7 +113,7 @@ The workflow combined landcover datasets with visual inspection and literature r
 **Q1:** How do different landcover types behave before, during and after a drought? Is there any difference visible during the recovery?
 
 ![basic_ts_ndvi_all_landcovers (1).jpg](https://raw.githubusercontent.com/ESA-eodashboards/eodashboard-narratives/92f3669788faccff93042ca65c48545ceadb7880/assets/HannahKemper/basictsndvialllandcovers-1-1795122923083.jpg)
-**Fig. 6:** General NDVI time-series without considering landcover types
+**Fig. 6:** Drought occurence by land cove type
 
 Looking at generic NDVI mean values across the study areas, there is very little difference visible for the identified drought period. It is crucial to consider landcover types and ecosystems while studying drought impacts.
 While splitting the NDVI mean values into different landcover types, more differences are visible.
